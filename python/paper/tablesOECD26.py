@@ -95,7 +95,7 @@ LAYERNAME = {1: 'Model', 2: r'Own $\omega$'}
 # figures 7.2 and 7.3 show the model under both at the paper's variant; every other exhibit is k = 2's.
 COSTS = (1, 2)
 COSTKEY = C.COSTKEYS                                                   # mark series and `% row:` parts
-COSTNAME = {1: 'linear cost', 2: 'squared cost'}                         # legends and table headers, after "model, "
+COSTNAME = {1: 'linear cost', 2: 'quadratic cost'}                         # legends and table headers, after "model, "
 COSTTITLE = {1: 'Cost linear in the tax rate', 2: 'Cost in the tax rate squared'}       # panel titles
 COSTTEX = {1: 'the cost linear in the tax rate', 2: 'the cost in the tax rate squared'}
 

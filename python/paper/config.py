@@ -46,7 +46,7 @@ PIRCOSTN = {'pi': r'$\lambda_n = \varepsilon\,\Pi_n/R_n$',
 # the supplemental appendix names them: COSTKEYS the `cost` column of its datasets and the suffix of an output's k = 1
 # twin (costSuffix: '_linear'; k = 2's outputs carry none), COSTWORDS the prose, COSTEQ the paper's equation.
 COSTKEYS = {1: 'linear', 2: 'squared'}
-COSTWORDS = {1: 'the linear cost', 2: 'the squared cost'}
+COSTWORDS = {1: 'the linear cost', 2: 'the quadratic cost'}
 COSTEQ = {1: 'eq:esc:budget', 2: 'eq:esc:fk'}
 
 

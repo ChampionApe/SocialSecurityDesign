@@ -68,7 +68,7 @@ OUTPUTS = {
     # C5_criticalTurnout.csv), the two costs calibrated under log, the 2020 tax against a design pinned on the whole
     # path, with and without the cost (the figure writes its note, US_ESC_TauTheta_note.tex), and the decompositions
     # section 7 and appendix C.2 state (c5Numbers.py design, designCRRA, lambda).
-    # Each of these but ESC_Timing (no cost) is under the squared cost (results/esc/, results/numerical/) and has a twin
+    # Each of these but ESC_Timing (no cost) is under the quadratic cost (results/esc/, results/numerical/) and has a twin
     # `<name>_linear` under the cost linear in the tax (config.costSuffix; results/esc_tau1/, results/numerical_tau1/),
     # which the pages show in a tab beside it.
     'UK_ESC_Calibration':     ('table', tablesUS.ukEscCalibrationTable, 'Tables/UK_ESC_Calibration.tex'),

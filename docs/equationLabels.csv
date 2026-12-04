@@ -395,6 +395,7 @@ eq:LOG:nuCondition,eq:LOG:nuCondition,paper,equation,B7,42,
 eq:LOG:nuEffect,eq:LOG:nuEffect,paper,equation,B6,42,
 eq:LOG:repAgentTax,eq:LOG:repAgentTax,paper,equation,B10,45,
 eq:LOG:thetaEffect,eq:LOG:thetaEffect,paper,equation,B8,43,
+eq:benefit,eq:benefit,paper,equation,8c,9,
 eq:calibration_eta,eq:calibration_eta,paper,equation,E1,59,
 eq:esc:E2,eq:esc:E2,paper,equation,C10,52,
 eq:esc:budget,eq:esc:budget,paper,equation,17,27,
@@ -444,7 +445,7 @@ sec:argentina,sec:argentina,paper,section,5,16,Pension System Reform in Argentin
 sec:conclu,sec:conclu,paper,section,8,33,Conclusions
 sec:esc,sec:esc,paper,section,7,25,Endogenous Pension Design
 sec:esc:calibration,sec:esc:calibration,paper,subsection,7.2,28,Calibration and the determinants of the design
-sec:esc:cost,sec:esc:cost,paper,subsection,7.1,25,The deadweight cost of redistribution
+sec:esc:cost,sec:esc:cost,paper,subsection,7.1,26,The deadweight cost of redistribution
 sec:esc:crossSection,sec:esc:crossSection,paper,subsection,7.3,31,Pension design on the OECD cross-section
 sec:esc:results,sec:esc:results,paper,subsection,7.2,28,Calibration and the determinants of the design
 sec:introduction,sec:introduction,paper,section,1,1,Introduction

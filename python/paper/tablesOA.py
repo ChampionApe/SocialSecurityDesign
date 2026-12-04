@@ -395,7 +395,7 @@ COSTNAME = {'scale': r'The cost on the design'}         # config.US['esc']['spec
 
 
 def _costName(k, capital = True):
-    """ 'The linear cost' / 'the squared cost' (config.COSTWORDS) of the cost with tau^k. """
+    """ 'The linear cost' / 'the quadratic cost' (config.COSTWORDS) of the cost with tau^k. """
     s = C.COSTWORDS[k]
     return s[0].upper() + s[1:] if capital else s
 
@@ -1001,7 +1001,7 @@ def argSpendingBaseline():
 
 
 # ---------------------------------------------------------------------------------------------------
-# Page C2: the U.S. under the linear and the squared cost side by side (ESC_TauPower).
+# Page C2: the U.S. under the linear and the quadratic cost side by side (ESC_TauPower).
 # ---------------------------------------------------------------------------------------------------
 def escTauPower():
     r""" The U.S. under the cost linear in the tax ($k = 1$, config.US['tau1'], the cost of sections 7.1-7.2) and under
@@ -1042,7 +1042,7 @@ def escTauPower():
             r'reading is a new equilibrium path read in ' + year0 + '.')
     src = ', '.join(os.path.relpath(p, C.REPO).replace('\\', '/') for k in ks for p in d[k]['paths']
                     + (os.path.join(D.escDir(k), 'escCalibrationCRRA.csv'),))
-    return _xwrap('ESC_TauPower', src, r'The U.S.\ under the linear and the squared cost',
+    return _xwrap('ESC_TauPower', src, r'The U.S.\ under the linear and the quadratic cost',
                   _label('ESC_TauPower'), r'>{\raggedright\arraybackslash}p{7.4cm}YY',
                   [''] + [r'\textbf{' + _costName(k)[4:].capitalize() + r'}, $\bm{k = ' + str(int(k)) + '}$'
                           for k in ks],
