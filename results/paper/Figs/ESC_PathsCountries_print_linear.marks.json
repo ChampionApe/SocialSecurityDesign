@@ -1,0 +1,3749 @@
+{
+ "figure": "ESC_PathsCountries_print_linear",
+ "marks": [
+  {
+   "id": "ESC_PathsCountries_print_linear--US--nu--US--pinned--1990",
+   "label": "1990",
+   "series": "U.S.",
+   "panel": "Workers per retiree ν",
+   "value": 1.405486132,
+   "text": "1.405",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--nu--US--pinned--2020",
+   "label": "2020",
+   "series": "U.S.",
+   "panel": "Workers per retiree ν",
+   "value": 1.339667763,
+   "text": "1.340",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--nu--US--pinned--2050",
+   "label": "2050",
+   "series": "U.S.",
+   "panel": "Workers per retiree ν",
+   "value": 1.121998644,
+   "text": "1.122",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--nu--US--pinned--2080",
+   "label": "2080",
+   "series": "U.S.",
+   "panel": "Workers per retiree ν",
+   "value": 1.06888045,
+   "text": "1.069",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--nu--US--pinned--2110",
+   "label": "2110",
+   "series": "U.S.",
+   "panel": "Workers per retiree ν",
+   "value": 1.06888045,
+   "text": "1.069",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--nu--UK--pinned--1990",
+   "label": "1990",
+   "series": "UK",
+   "panel": "Workers per retiree ν",
+   "value": 1.091919431,
+   "text": "1.092",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--nu--UK--pinned--2020",
+   "label": "2020",
+   "series": "UK",
+   "panel": "Workers per retiree ν",
+   "value": 1.174034715,
+   "text": "1.174",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--nu--UK--pinned--2050",
+   "label": "2050",
+   "series": "UK",
+   "panel": "Workers per retiree ν",
+   "value": 1.121048169,
+   "text": "1.121",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--nu--UK--pinned--2080",
+   "label": "2080",
+   "series": "UK",
+   "panel": "Workers per retiree ν",
+   "value": 1.005980689,
+   "text": "1.006",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--nu--UK--pinned--2110",
+   "label": "2110",
+   "series": "UK",
+   "panel": "Workers per retiree ν",
+   "value": 1.005980689,
+   "text": "1.006",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--nu--FR--pinned--1990",
+   "label": "1990",
+   "series": "France",
+   "panel": "Workers per retiree ν",
+   "value": 1.098687368,
+   "text": "1.099",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--nu--FR--pinned--2020",
+   "label": "2020",
+   "series": "France",
+   "panel": "Workers per retiree ν",
+   "value": 1.038558379,
+   "text": "1.039",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--nu--FR--pinned--2050",
+   "label": "2050",
+   "series": "France",
+   "panel": "Workers per retiree ν",
+   "value": 0.9672395885,
+   "text": "0.967",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--nu--FR--pinned--2080",
+   "label": "2080",
+   "series": "France",
+   "panel": "Workers per retiree ν",
+   "value": 0.9328993687,
+   "text": "0.933",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--nu--FR--pinned--2110",
+   "label": "2110",
+   "series": "France",
+   "panel": "Workers per retiree ν",
+   "value": 0.9328993687,
+   "text": "0.933",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--theta--US--chosen--1990",
+   "label": "1990",
+   "series": "U.S.",
+   "panel": "Pension design θ",
+   "value": 0.4990821774,
+   "text": "0.499",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--theta--US--chosen--2020",
+   "label": "2020",
+   "series": "U.S.",
+   "panel": "Pension design θ",
+   "value": 0.544496,
+   "text": "0.544",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--theta--US--chosen--2050",
+   "label": "2050",
+   "series": "U.S.",
+   "panel": "Pension design θ",
+   "value": 0.659186037,
+   "text": "0.659",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--theta--US--chosen--2080",
+   "label": "2080",
+   "series": "U.S.",
+   "panel": "Pension design θ",
+   "value": 0.687114622,
+   "text": "0.687",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--theta--US--chosen--2110",
+   "label": "2110",
+   "series": "U.S.",
+   "panel": "Pension design θ",
+   "value": 0.6892332124,
+   "text": "0.689",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--theta--UK--chosen--1990",
+   "label": "1990",
+   "series": "UK",
+   "panel": "Pension design θ",
+   "value": 0.5637156287,
+   "text": "0.564",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--theta--UK--chosen--2020",
+   "label": "2020",
+   "series": "UK",
+   "panel": "Pension design θ",
+   "value": 0.50773923,
+   "text": "0.508",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--theta--UK--chosen--2050",
+   "label": "2050",
+   "series": "UK",
+   "panel": "Pension design θ",
+   "value": 0.5395512771,
+   "text": "0.540",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--theta--UK--chosen--2080",
+   "label": "2080",
+   "series": "UK",
+   "panel": "Pension design θ",
+   "value": 0.6100424355,
+   "text": "0.610",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--theta--UK--chosen--2110",
+   "label": "2110",
+   "series": "UK",
+   "panel": "Pension design θ",
+   "value": 0.6186046136,
+   "text": "0.619",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--theta--FR--chosen--1990",
+   "label": "1990",
+   "series": "France",
+   "panel": "Pension design θ",
+   "value": 0.6136041954,
+   "text": "0.614",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--theta--FR--chosen--2020",
+   "label": "2020",
+   "series": "France",
+   "panel": "Pension design θ",
+   "value": 0.6365379801,
+   "text": "0.637",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--theta--FR--chosen--2050",
+   "label": "2050",
+   "series": "France",
+   "panel": "Pension design θ",
+   "value": 0.6662381062,
+   "text": "0.666",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--theta--FR--chosen--2080",
+   "label": "2080",
+   "series": "France",
+   "panel": "Pension design θ",
+   "value": 0.6840136253,
+   "text": "0.684",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--theta--FR--chosen--2110",
+   "label": "2110",
+   "series": "France",
+   "panel": "Pension design θ",
+   "value": 0.6877050132,
+   "text": "0.688",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--theta--US--observed--2020",
+   "label": "2020",
+   "series": "U.S., observed design",
+   "panel": "Pension design θ",
+   "value": 0.544496,
+   "text": "0.544",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--theta--UK--observed--2020",
+   "label": "2020",
+   "series": "UK, observed design",
+   "panel": "Pension design θ",
+   "value": 0.181208,
+   "text": "0.181",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--theta--FR--observed--2020",
+   "label": "2020",
+   "series": "France, observed design",
+   "panel": "Pension design θ",
+   "value": 0.82188,
+   "text": "0.822",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--tau--US--chosen--1990",
+   "label": "1990",
+   "series": "U.S.",
+   "panel": "Tax rate τ, %",
+   "value": 9.630409184,
+   "text": "9.63%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--tau--US--chosen--2020",
+   "label": "2020",
+   "series": "U.S.",
+   "panel": "Tax rate τ, %",
+   "value": 10.83991637,
+   "text": "10.84%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--tau--US--chosen--2050",
+   "label": "2050",
+   "series": "U.S.",
+   "panel": "Tax rate τ, %",
+   "value": 15.59728608,
+   "text": "15.60%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--tau--US--chosen--2080",
+   "label": "2080",
+   "series": "U.S.",
+   "panel": "Tax rate τ, %",
+   "value": 16.95688457,
+   "text": "16.96%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--tau--US--chosen--2110",
+   "label": "2110",
+   "series": "U.S.",
+   "panel": "Tax rate τ, %",
+   "value": 16.95886635,
+   "text": "16.96%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--tau--UK--chosen--1990",
+   "label": "1990",
+   "series": "UK",
+   "panel": "Tax rate τ, %",
+   "value": 14.40346686,
+   "text": "14.40%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--tau--UK--chosen--2020",
+   "label": "2020",
+   "series": "UK",
+   "panel": "Tax rate τ, %",
+   "value": 12.4089787,
+   "text": "12.41%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--tau--UK--chosen--2050",
+   "label": "2050",
+   "series": "UK",
+   "panel": "Tax rate τ, %",
+   "value": 13.67115063,
+   "text": "13.67%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--tau--UK--chosen--2080",
+   "label": "2080",
+   "series": "UK",
+   "panel": "Tax rate τ, %",
+   "value": 16.70787569,
+   "text": "16.71%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--tau--UK--chosen--2110",
+   "label": "2110",
+   "series": "UK",
+   "panel": "Tax rate τ, %",
+   "value": 16.71200605,
+   "text": "16.71%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--tau--FR--chosen--1990",
+   "label": "1990",
+   "series": "France",
+   "panel": "Tax rate τ, %",
+   "value": 19.32930946,
+   "text": "19.33%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--tau--FR--chosen--2020",
+   "label": "2020",
+   "series": "France",
+   "panel": "Tax rate τ, %",
+   "value": 20.93151927,
+   "text": "20.93%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--tau--FR--chosen--2050",
+   "label": "2050",
+   "series": "France",
+   "panel": "Tax rate τ, %",
+   "value": 22.96646375,
+   "text": "22.97%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--tau--FR--chosen--2080",
+   "label": "2080",
+   "series": "France",
+   "panel": "Tax rate τ, %",
+   "value": 24.00297862,
+   "text": "24.00%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--tau--FR--chosen--2110",
+   "label": "2110",
+   "series": "France",
+   "panel": "Tax rate τ, %",
+   "value": 24.00446465,
+   "text": "24.00%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--sr--US--chosen--1990",
+   "label": "1990",
+   "series": "U.S.",
+   "panel": "Savings over GDP, %",
+   "value": 16.64475103,
+   "text": "16.64%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--sr--US--chosen--2020",
+   "label": "2020",
+   "series": "U.S.",
+   "panel": "Savings over GDP, %",
+   "value": 15.4195663,
+   "text": "15.42%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--sr--US--chosen--2050",
+   "label": "2050",
+   "series": "U.S.",
+   "panel": "Savings over GDP, %",
+   "value": 14.34087395,
+   "text": "14.34%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--sr--US--chosen--2080",
+   "label": "2080",
+   "series": "U.S.",
+   "panel": "Savings over GDP, %",
+   "value": 14.10783563,
+   "text": "14.11%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--sr--US--chosen--2110",
+   "label": "2110",
+   "series": "U.S.",
+   "panel": "Savings over GDP, %",
+   "value": 14.10749896,
+   "text": "14.11%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--sr--UK--chosen--1990",
+   "label": "1990",
+   "series": "UK",
+   "panel": "Savings over GDP, %",
+   "value": 15.34449472,
+   "text": "15.34%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--sr--UK--chosen--2020",
+   "label": "2020",
+   "series": "UK",
+   "panel": "Savings over GDP, %",
+   "value": 15.44315482,
+   "text": "15.44%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--sr--UK--chosen--2050",
+   "label": "2050",
+   "series": "UK",
+   "panel": "Savings over GDP, %",
+   "value": 14.63101346,
+   "text": "14.63%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--sr--UK--chosen--2080",
+   "label": "2080",
+   "series": "UK",
+   "panel": "Savings over GDP, %",
+   "value": 14.11016138,
+   "text": "14.11%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--sr--UK--chosen--2110",
+   "label": "2110",
+   "series": "UK",
+   "panel": "Savings over GDP, %",
+   "value": 14.10946168,
+   "text": "14.11%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--sr--FR--chosen--1990",
+   "label": "1990",
+   "series": "France",
+   "panel": "Savings over GDP, %",
+   "value": 12.99955095,
+   "text": "13.00%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--sr--FR--chosen--2020",
+   "label": "2020",
+   "series": "France",
+   "panel": "Savings over GDP, %",
+   "value": 12.43170524,
+   "text": "12.43%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--sr--FR--chosen--2050",
+   "label": "2050",
+   "series": "France",
+   "panel": "Savings over GDP, %",
+   "value": 11.96014387,
+   "text": "11.96%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--sr--FR--chosen--2080",
+   "label": "2080",
+   "series": "France",
+   "panel": "Savings over GDP, %",
+   "value": 11.79625499,
+   "text": "11.80%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--sr--FR--chosen--2110",
+   "label": "2110",
+   "series": "France",
+   "panel": "Savings over GDP, %",
+   "value": 11.79602433,
+   "text": "11.80%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--workweek--US--chosen--1990",
+   "label": "1990",
+   "series": "U.S.",
+   "panel": "Workweek, hours",
+   "value": 39.3146706,
+   "text": "39.31 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--workweek--US--chosen--2020",
+   "label": "2020",
+   "series": "U.S.",
+   "panel": "Workweek, hours",
+   "value": 39.51132859,
+   "text": "39.51 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--workweek--US--chosen--2050",
+   "label": "2050",
+   "series": "U.S.",
+   "panel": "Workweek, hours",
+   "value": 39.35665424,
+   "text": "39.36 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--workweek--US--chosen--2080",
+   "label": "2080",
+   "series": "U.S.",
+   "panel": "Workweek, hours",
+   "value": 39.20763289,
+   "text": "39.21 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--workweek--US--chosen--2110",
+   "label": "2110",
+   "series": "U.S.",
+   "panel": "Workweek, hours",
+   "value": 39.15307165,
+   "text": "39.15 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--workweek--UK--chosen--1990",
+   "label": "1990",
+   "series": "UK",
+   "panel": "Workweek, hours",
+   "value": 34.75746572,
+   "text": "34.76 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--workweek--UK--chosen--2020",
+   "label": "2020",
+   "series": "UK",
+   "panel": "Workweek, hours",
+   "value": 34.83357958,
+   "text": "34.83 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--workweek--UK--chosen--2050",
+   "label": "2050",
+   "series": "UK",
+   "panel": "Workweek, hours",
+   "value": 34.91998399,
+   "text": "34.92 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--workweek--UK--chosen--2080",
+   "label": "2080",
+   "series": "UK",
+   "panel": "Workweek, hours",
+   "value": 34.77422602,
+   "text": "34.77 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--workweek--UK--chosen--2110",
+   "label": "2110",
+   "series": "UK",
+   "panel": "Workweek, hours",
+   "value": 34.71825087,
+   "text": "34.72 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--workweek--FR--chosen--1990",
+   "label": "1990",
+   "series": "France",
+   "panel": "Workweek, hours",
+   "value": 35.0680433,
+   "text": "35.07 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--workweek--FR--chosen--2020",
+   "label": "2020",
+   "series": "France",
+   "panel": "Workweek, hours",
+   "value": 35.05242992,
+   "text": "35.05 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--workweek--FR--chosen--2050",
+   "label": "2050",
+   "series": "France",
+   "panel": "Workweek, hours",
+   "value": 34.94976597,
+   "text": "34.95 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--workweek--FR--chosen--2080",
+   "label": "2080",
+   "series": "France",
+   "panel": "Workweek, hours",
+   "value": 34.84227074,
+   "text": "34.84 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--US--workweek--FR--chosen--2110",
+   "label": "2110",
+   "series": "France",
+   "panel": "Workweek, hours",
+   "value": 34.80174468,
+   "text": "34.80 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "US",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--nu--US--pinned--1990",
+   "label": "1990",
+   "series": "U.S.",
+   "panel": "Workers per retiree ν",
+   "value": 1.405486132,
+   "text": "1.405",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--nu--US--pinned--2020",
+   "label": "2020",
+   "series": "U.S.",
+   "panel": "Workers per retiree ν",
+   "value": 1.339667763,
+   "text": "1.340",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--nu--US--pinned--2050",
+   "label": "2050",
+   "series": "U.S.",
+   "panel": "Workers per retiree ν",
+   "value": 1.121998644,
+   "text": "1.122",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--nu--US--pinned--2080",
+   "label": "2080",
+   "series": "U.S.",
+   "panel": "Workers per retiree ν",
+   "value": 1.06888045,
+   "text": "1.069",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--nu--US--pinned--2110",
+   "label": "2110",
+   "series": "U.S.",
+   "panel": "Workers per retiree ν",
+   "value": 1.06888045,
+   "text": "1.069",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--nu--UK--pinned--1990",
+   "label": "1990",
+   "series": "UK",
+   "panel": "Workers per retiree ν",
+   "value": 1.091919431,
+   "text": "1.092",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--nu--UK--pinned--2020",
+   "label": "2020",
+   "series": "UK",
+   "panel": "Workers per retiree ν",
+   "value": 1.174034715,
+   "text": "1.174",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--nu--UK--pinned--2050",
+   "label": "2050",
+   "series": "UK",
+   "panel": "Workers per retiree ν",
+   "value": 1.121048169,
+   "text": "1.121",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--nu--UK--pinned--2080",
+   "label": "2080",
+   "series": "UK",
+   "panel": "Workers per retiree ν",
+   "value": 1.005980689,
+   "text": "1.006",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--nu--UK--pinned--2110",
+   "label": "2110",
+   "series": "UK",
+   "panel": "Workers per retiree ν",
+   "value": 1.005980689,
+   "text": "1.006",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--nu--FR--pinned--1990",
+   "label": "1990",
+   "series": "France",
+   "panel": "Workers per retiree ν",
+   "value": 1.098687368,
+   "text": "1.099",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--nu--FR--pinned--2020",
+   "label": "2020",
+   "series": "France",
+   "panel": "Workers per retiree ν",
+   "value": 1.038558379,
+   "text": "1.039",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--nu--FR--pinned--2050",
+   "label": "2050",
+   "series": "France",
+   "panel": "Workers per retiree ν",
+   "value": 0.9672395885,
+   "text": "0.967",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--nu--FR--pinned--2080",
+   "label": "2080",
+   "series": "France",
+   "panel": "Workers per retiree ν",
+   "value": 0.9328993687,
+   "text": "0.933",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--nu--FR--pinned--2110",
+   "label": "2110",
+   "series": "France",
+   "panel": "Workers per retiree ν",
+   "value": 0.9328993687,
+   "text": "0.933",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "nu",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--theta--US--chosen--1990",
+   "label": "1990",
+   "series": "U.S.",
+   "panel": "Pension design θ",
+   "value": 0.4990821774,
+   "text": "0.499",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--theta--US--chosen--2020",
+   "label": "2020",
+   "series": "U.S.",
+   "panel": "Pension design θ",
+   "value": 0.544496,
+   "text": "0.544",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--theta--US--chosen--2050",
+   "label": "2050",
+   "series": "U.S.",
+   "panel": "Pension design θ",
+   "value": 0.659186037,
+   "text": "0.659",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--theta--US--chosen--2080",
+   "label": "2080",
+   "series": "U.S.",
+   "panel": "Pension design θ",
+   "value": 0.687114622,
+   "text": "0.687",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--theta--US--chosen--2110",
+   "label": "2110",
+   "series": "U.S.",
+   "panel": "Pension design θ",
+   "value": 0.6892332124,
+   "text": "0.689",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--theta--UK--chosen--1990",
+   "label": "1990",
+   "series": "UK",
+   "panel": "Pension design θ",
+   "value": 0.2736031756,
+   "text": "0.274",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--theta--UK--chosen--2020",
+   "label": "2020",
+   "series": "UK",
+   "panel": "Pension design θ",
+   "value": 0.1812080373,
+   "text": "0.181",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--theta--UK--chosen--2050",
+   "label": "2050",
+   "series": "UK",
+   "panel": "Pension design θ",
+   "value": 0.2339747549,
+   "text": "0.234",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--theta--UK--chosen--2080",
+   "label": "2080",
+   "series": "UK",
+   "panel": "Pension design θ",
+   "value": 0.3511415108,
+   "text": "0.351",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--theta--UK--chosen--2110",
+   "label": "2110",
+   "series": "UK",
+   "panel": "Pension design θ",
+   "value": 0.3645428529,
+   "text": "0.365",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--theta--FR--chosen--1990",
+   "label": "1990",
+   "series": "France",
+   "panel": "Pension design θ",
+   "value": 0.8098264682,
+   "text": "0.810",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--theta--FR--chosen--2020",
+   "label": "2020",
+   "series": "France",
+   "panel": "Pension design θ",
+   "value": 0.82188,
+   "text": "0.822",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--theta--FR--chosen--2050",
+   "label": "2050",
+   "series": "France",
+   "panel": "Pension design θ",
+   "value": 0.8371361356,
+   "text": "0.837",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--theta--FR--chosen--2080",
+   "label": "2080",
+   "series": "France",
+   "panel": "Pension design θ",
+   "value": 0.8460906168,
+   "text": "0.846",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--theta--FR--chosen--2110",
+   "label": "2110",
+   "series": "France",
+   "panel": "Pension design θ",
+   "value": 0.8478816034,
+   "text": "0.848",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--theta--US--observed--2020",
+   "label": "2020",
+   "series": "U.S., observed design",
+   "panel": "Pension design θ",
+   "value": 0.544496,
+   "text": "0.544",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--theta--UK--observed--2020",
+   "label": "2020",
+   "series": "UK, observed design",
+   "panel": "Pension design θ",
+   "value": 0.181208,
+   "text": "0.181",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--theta--FR--observed--2020",
+   "label": "2020",
+   "series": "France, observed design",
+   "panel": "Pension design θ",
+   "value": 0.82188,
+   "text": "0.822",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "theta",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--tau--US--chosen--1990",
+   "label": "1990",
+   "series": "U.S.",
+   "panel": "Tax rate τ, %",
+   "value": 9.630409184,
+   "text": "9.63%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--tau--US--chosen--2020",
+   "label": "2020",
+   "series": "U.S.",
+   "panel": "Tax rate τ, %",
+   "value": 10.83991637,
+   "text": "10.84%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--tau--US--chosen--2050",
+   "label": "2050",
+   "series": "U.S.",
+   "panel": "Tax rate τ, %",
+   "value": 15.59728608,
+   "text": "15.60%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--tau--US--chosen--2080",
+   "label": "2080",
+   "series": "U.S.",
+   "panel": "Tax rate τ, %",
+   "value": 16.95688457,
+   "text": "16.96%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--tau--US--chosen--2110",
+   "label": "2110",
+   "series": "U.S.",
+   "panel": "Tax rate τ, %",
+   "value": 16.95886635,
+   "text": "16.96%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--tau--UK--chosen--1990",
+   "label": "1990",
+   "series": "UK",
+   "panel": "Tax rate τ, %",
+   "value": 13.42500072,
+   "text": "13.43%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--tau--UK--chosen--2020",
+   "label": "2020",
+   "series": "UK",
+   "panel": "Tax rate τ, %",
+   "value": 11.53624575,
+   "text": "11.54%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--tau--UK--chosen--2050",
+   "label": "2050",
+   "series": "UK",
+   "panel": "Tax rate τ, %",
+   "value": 12.72737834,
+   "text": "12.73%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--tau--UK--chosen--2080",
+   "label": "2080",
+   "series": "UK",
+   "panel": "Tax rate τ, %",
+   "value": 15.63404609,
+   "text": "15.63%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--tau--UK--chosen--2110",
+   "label": "2110",
+   "series": "UK",
+   "panel": "Tax rate τ, %",
+   "value": 15.64018212,
+   "text": "15.64%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--tau--FR--chosen--1990",
+   "label": "1990",
+   "series": "France",
+   "panel": "Tax rate τ, %",
+   "value": 19.18659552,
+   "text": "19.19%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--tau--FR--chosen--2020",
+   "label": "2020",
+   "series": "France",
+   "panel": "Tax rate τ, %",
+   "value": 20.82600847,
+   "text": "20.83%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--tau--FR--chosen--2050",
+   "label": "2050",
+   "series": "France",
+   "panel": "Tax rate τ, %",
+   "value": 22.89981683,
+   "text": "22.90%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--tau--FR--chosen--2080",
+   "label": "2080",
+   "series": "France",
+   "panel": "Tax rate τ, %",
+   "value": 23.95252488,
+   "text": "23.95%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--tau--FR--chosen--2110",
+   "label": "2110",
+   "series": "France",
+   "panel": "Tax rate τ, %",
+   "value": 23.95328507,
+   "text": "23.95%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "tau",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--sr--US--chosen--1990",
+   "label": "1990",
+   "series": "U.S.",
+   "panel": "Savings over GDP, %",
+   "value": 16.64475103,
+   "text": "16.64%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--sr--US--chosen--2020",
+   "label": "2020",
+   "series": "U.S.",
+   "panel": "Savings over GDP, %",
+   "value": 15.4195663,
+   "text": "15.42%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--sr--US--chosen--2050",
+   "label": "2050",
+   "series": "U.S.",
+   "panel": "Savings over GDP, %",
+   "value": 14.34087395,
+   "text": "14.34%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--sr--US--chosen--2080",
+   "label": "2080",
+   "series": "U.S.",
+   "panel": "Savings over GDP, %",
+   "value": 14.10783563,
+   "text": "14.11%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--sr--US--chosen--2110",
+   "label": "2110",
+   "series": "U.S.",
+   "panel": "Savings over GDP, %",
+   "value": 14.10749896,
+   "text": "14.11%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--sr--UK--chosen--1990",
+   "label": "1990",
+   "series": "UK",
+   "panel": "Savings over GDP, %",
+   "value": 15.81949137,
+   "text": "15.82%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--sr--UK--chosen--2020",
+   "label": "2020",
+   "series": "UK",
+   "panel": "Savings over GDP, %",
+   "value": 15.91346579,
+   "text": "15.91%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--sr--UK--chosen--2050",
+   "label": "2050",
+   "series": "UK",
+   "panel": "Savings over GDP, %",
+   "value": 15.11234239,
+   "text": "15.11%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--sr--UK--chosen--2080",
+   "label": "2080",
+   "series": "UK",
+   "panel": "Savings over GDP, %",
+   "value": 14.59998641,
+   "text": "14.60%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--sr--UK--chosen--2110",
+   "label": "2110",
+   "series": "UK",
+   "panel": "Savings over GDP, %",
+   "value": 14.59892454,
+   "text": "14.60%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--sr--FR--chosen--1990",
+   "label": "1990",
+   "series": "France",
+   "panel": "Savings over GDP, %",
+   "value": 12.93192204,
+   "text": "12.93%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--sr--FR--chosen--2020",
+   "label": "2020",
+   "series": "France",
+   "panel": "Savings over GDP, %",
+   "value": 12.3566127,
+   "text": "12.36%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--sr--FR--chosen--2050",
+   "label": "2050",
+   "series": "France",
+   "panel": "Savings over GDP, %",
+   "value": 11.88217643,
+   "text": "11.88%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--sr--FR--chosen--2080",
+   "label": "2080",
+   "series": "France",
+   "panel": "Savings over GDP, %",
+   "value": 11.71844816,
+   "text": "11.72%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--sr--FR--chosen--2110",
+   "label": "2110",
+   "series": "France",
+   "panel": "Savings over GDP, %",
+   "value": 11.71833101,
+   "text": "11.72%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "sr",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--workweek--US--chosen--1990",
+   "label": "1990",
+   "series": "U.S.",
+   "panel": "Workweek, hours",
+   "value": 39.3146706,
+   "text": "39.31 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--workweek--US--chosen--2020",
+   "label": "2020",
+   "series": "U.S.",
+   "panel": "Workweek, hours",
+   "value": 39.51132859,
+   "text": "39.51 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--workweek--US--chosen--2050",
+   "label": "2050",
+   "series": "U.S.",
+   "panel": "Workweek, hours",
+   "value": 39.35665424,
+   "text": "39.36 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--workweek--US--chosen--2080",
+   "label": "2080",
+   "series": "U.S.",
+   "panel": "Workweek, hours",
+   "value": 39.20763289,
+   "text": "39.21 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--workweek--US--chosen--2110",
+   "label": "2110",
+   "series": "U.S.",
+   "panel": "Workweek, hours",
+   "value": 39.15307165,
+   "text": "39.15 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "main",
+     "country": "US",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--workweek--UK--chosen--1990",
+   "label": "1990",
+   "series": "UK",
+   "panel": "Workweek, hours",
+   "value": 34.65152116,
+   "text": "34.65 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--workweek--UK--chosen--2020",
+   "label": "2020",
+   "series": "UK",
+   "panel": "Workweek, hours",
+   "value": 34.75886133,
+   "text": "34.76 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--workweek--UK--chosen--2050",
+   "label": "2050",
+   "series": "UK",
+   "panel": "Workweek, hours",
+   "value": 34.86779994,
+   "text": "34.87 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--workweek--UK--chosen--2080",
+   "label": "2080",
+   "series": "UK",
+   "panel": "Workweek, hours",
+   "value": 34.75720496,
+   "text": "34.76 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--workweek--UK--chosen--2110",
+   "label": "2110",
+   "series": "UK",
+   "panel": "Workweek, hours",
+   "value": 34.71190432,
+   "text": "34.71 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--workweek--FR--chosen--1990",
+   "label": "1990",
+   "series": "France",
+   "panel": "Workweek, hours",
+   "value": 35.27254075,
+   "text": "35.27 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--workweek--FR--chosen--2020",
+   "label": "2020",
+   "series": "France",
+   "panel": "Workweek, hours",
+   "value": 35.25780604,
+   "text": "35.26 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--workweek--FR--chosen--2050",
+   "label": "2050",
+   "series": "France",
+   "panel": "Workweek, hours",
+   "value": 35.14582454,
+   "text": "35.15 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--workweek--FR--chosen--2080",
+   "label": "2080",
+   "series": "France",
+   "panel": "Workweek, hours",
+   "value": 35.03173626,
+   "text": "35.03 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsCountries_print_linear--own--workweek--FR--chosen--2110",
+   "label": "2110",
+   "series": "France",
+   "panel": "Workweek, hours",
+   "value": 34.98994298,
+   "text": "34.99 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "linear",
+     "variable": "workweek",
+     "year": 2110
+    }
+   }
+  }
+ ]
+}

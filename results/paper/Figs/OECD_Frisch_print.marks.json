@@ -1,0 +1,2903 @@
+{
+ "figure": "OECD_Frisch_print",
+ "marks": [
+  {
+   "id": "OECD_Frisch_print--rho--tau--theta0--rho0.5",
+   "label": "Pension design (θ = 0)",
+   "series": "ρ = 0.5",
+   "panel": "Tax rate",
+   "value": 4.059954977,
+   "text": "+4.06 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "theta0",
+     "outcome": "tau",
+     "rho": 0.5
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--tau--theta1--rho0.5",
+   "label": "Pension design (θ = 1)",
+   "series": "ρ = 0.5",
+   "panel": "Tax rate",
+   "value": -5.057503111,
+   "text": "−5.06 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "theta1",
+     "outcome": "tau",
+     "rho": 0.5
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--tau--acute--rho0.5",
+   "label": "Ageing (acute)",
+   "series": "ρ = 0.5",
+   "panel": "Tax rate",
+   "value": 9.11712315,
+   "text": "+9.12 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "tau",
+     "rho": 0.5
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--tau--mild--rho0.5",
+   "label": "Ageing (mild)",
+   "series": "ρ = 0.5",
+   "panel": "Tax rate",
+   "value": 4.178681166,
+   "text": "+4.18 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "mild",
+     "outcome": "tau",
+     "rho": 0.5
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--tau--income--rho0.5",
+   "label": "French income distr.",
+   "series": "ρ = 0.5",
+   "panel": "Tax rate",
+   "value": -2.395202123,
+   "text": "−2.40 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "tau",
+     "rho": 0.5
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--tau--voting--rho0.5",
+   "label": "French voting",
+   "series": "ρ = 0.5",
+   "panel": "Tax rate",
+   "value": 0.5221523204,
+   "text": "+0.52 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "tau",
+     "rho": 0.5
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--tau--leisure--rho0.5",
+   "label": "French leisure",
+   "series": "ρ = 0.5",
+   "panel": "Tax rate",
+   "value": 0.000185870706,
+   "text": "+0.0002 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "tau",
+     "rho": 0.5
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--tau--theta0--rho1.0",
+   "label": "Pension design (θ = 0)",
+   "series": "ρ = 1, the paper's",
+   "panel": "Tax rate",
+   "value": 3.070360774,
+   "text": "+3.07 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "theta0",
+     "outcome": "tau",
+     "rho": 1.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--tau--theta1--rho1.0",
+   "label": "Pension design (θ = 1)",
+   "series": "ρ = 1, the paper's",
+   "panel": "Tax rate",
+   "value": -3.604468823,
+   "text": "−3.60 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "theta1",
+     "outcome": "tau",
+     "rho": 1.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--tau--acute--rho1.0",
+   "label": "Ageing (acute)",
+   "series": "ρ = 1, the paper's",
+   "panel": "Tax rate",
+   "value": 8.562095392,
+   "text": "+8.56 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "tau",
+     "rho": 1.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--tau--mild--rho1.0",
+   "label": "Ageing (mild)",
+   "series": "ρ = 1, the paper's",
+   "panel": "Tax rate",
+   "value": 3.943404661,
+   "text": "+3.94 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "mild",
+     "outcome": "tau",
+     "rho": 1.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--tau--income--rho1.0",
+   "label": "French income distr.",
+   "series": "ρ = 1, the paper's",
+   "panel": "Tax rate",
+   "value": -2.015791352,
+   "text": "−2.02 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "tau",
+     "rho": 1.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--tau--voting--rho1.0",
+   "label": "French voting",
+   "series": "ρ = 1, the paper's",
+   "panel": "Tax rate",
+   "value": 1.464745399,
+   "text": "+1.46 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "tau",
+     "rho": 1.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--tau--leisure--rho1.0",
+   "label": "French leisure",
+   "series": "ρ = 1, the paper's",
+   "panel": "Tax rate",
+   "value": -8.881784197e-15,
+   "text": "0.0000 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "tau",
+     "rho": 1.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--tau--theta0--rho2.0",
+   "label": "Pension design (θ = 0)",
+   "series": "ρ = 2",
+   "panel": "Tax rate",
+   "value": 0.8009258923,
+   "text": "+0.80 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "theta0",
+     "outcome": "tau",
+     "rho": 2.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--tau--theta1--rho2.0",
+   "label": "Pension design (θ = 1)",
+   "series": "ρ = 2",
+   "panel": "Tax rate",
+   "value": -1.242681972,
+   "text": "−1.24 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "theta1",
+     "outcome": "tau",
+     "rho": 2.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--tau--acute--rho2.0",
+   "label": "Ageing (acute)",
+   "series": "ρ = 2",
+   "panel": "Tax rate",
+   "value": 7.613174698,
+   "text": "+7.61 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "tau",
+     "rho": 2.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--tau--mild--rho2.0",
+   "label": "Ageing (mild)",
+   "series": "ρ = 2",
+   "panel": "Tax rate",
+   "value": 3.543569039,
+   "text": "+3.54 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "mild",
+     "outcome": "tau",
+     "rho": 2.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--tau--income--rho2.0",
+   "label": "French income distr.",
+   "series": "ρ = 2",
+   "panel": "Tax rate",
+   "value": -1.295290319,
+   "text": "−1.30 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "tau",
+     "rho": 2.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--tau--voting--rho2.0",
+   "label": "French voting",
+   "series": "ρ = 2",
+   "panel": "Tax rate",
+   "value": 2.82341242,
+   "text": "+2.82 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "tau",
+     "rho": 2.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--tau--leisure--rho2.0",
+   "label": "French leisure",
+   "series": "ρ = 2",
+   "panel": "Tax rate",
+   "value": 0.001216561419,
+   "text": "+0.001 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "tau",
+     "rho": 2.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--sr--theta0--rho0.5",
+   "label": "Pension design (θ = 0)",
+   "series": "ρ = 0.5",
+   "panel": "Savings over GDP",
+   "value": -1.706128569,
+   "text": "−1.71 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "theta0",
+     "outcome": "sr",
+     "rho": 0.5
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--sr--theta1--rho0.5",
+   "label": "Pension design (θ = 1)",
+   "series": "ρ = 0.5",
+   "panel": "Savings over GDP",
+   "value": 2.693894376,
+   "text": "+2.69 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "theta1",
+     "outcome": "sr",
+     "rho": 0.5
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--sr--acute--rho0.5",
+   "label": "Ageing (acute)",
+   "series": "ρ = 0.5",
+   "panel": "Savings over GDP",
+   "value": -2.207658814,
+   "text": "−2.21 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "sr",
+     "rho": 0.5
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--sr--mild--rho0.5",
+   "label": "Ageing (mild)",
+   "series": "ρ = 0.5",
+   "panel": "Savings over GDP",
+   "value": -1.031649242,
+   "text": "−1.03 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "mild",
+     "outcome": "sr",
+     "rho": 0.5
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--sr--income--rho0.5",
+   "label": "French income distr.",
+   "series": "ρ = 0.5",
+   "panel": "Savings over GDP",
+   "value": 1.340522217,
+   "text": "+1.34 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "sr",
+     "rho": 0.5
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--sr--voting--rho0.5",
+   "label": "French voting",
+   "series": "ρ = 0.5",
+   "panel": "Savings over GDP",
+   "value": -0.283486048,
+   "text": "−0.28 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "sr",
+     "rho": 0.5
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--sr--leisure--rho0.5",
+   "label": "French leisure",
+   "series": "ρ = 0.5",
+   "panel": "Savings over GDP",
+   "value": 0.0006210088054,
+   "text": "+0.001 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "sr",
+     "rho": 0.5
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--sr--theta0--rho1.0",
+   "label": "Pension design (θ = 0)",
+   "series": "ρ = 1, the paper's",
+   "panel": "Savings over GDP",
+   "value": -0.7916442614,
+   "text": "−0.79 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "theta0",
+     "outcome": "sr",
+     "rho": 1.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--sr--theta1--rho1.0",
+   "label": "Pension design (θ = 1)",
+   "series": "ρ = 1, the paper's",
+   "panel": "Savings over GDP",
+   "value": 1.183941017,
+   "text": "+1.18 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "theta1",
+     "outcome": "sr",
+     "rho": 1.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--sr--acute--rho1.0",
+   "label": "Ageing (acute)",
+   "series": "ρ = 1, the paper's",
+   "panel": "Savings over GDP",
+   "value": -2.023472912,
+   "text": "−2.02 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "sr",
+     "rho": 1.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--sr--mild--rho1.0",
+   "label": "Ageing (mild)",
+   "series": "ρ = 1, the paper's",
+   "panel": "Savings over GDP",
+   "value": -0.9670329906,
+   "text": "−0.97 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "mild",
+     "outcome": "sr",
+     "rho": 1.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--sr--income--rho1.0",
+   "label": "French income distr.",
+   "series": "ρ = 1, the paper's",
+   "panel": "Savings over GDP",
+   "value": 0.7396900792,
+   "text": "+0.74 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "sr",
+     "rho": 1.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--sr--voting--rho1.0",
+   "label": "French voting",
+   "series": "ρ = 1, the paper's",
+   "panel": "Savings over GDP",
+   "value": -0.5206362882,
+   "text": "−0.52 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "sr",
+     "rho": 1.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--sr--leisure--rho1.0",
+   "label": "French leisure",
+   "series": "ρ = 1, the paper's",
+   "panel": "Savings over GDP",
+   "value": 1.065814104e-14,
+   "text": "0.0000 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "sr",
+     "rho": 1.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--sr--theta0--rho2.0",
+   "label": "Pension design (θ = 0)",
+   "series": "ρ = 2",
+   "panel": "Savings over GDP",
+   "value": -0.01263817963,
+   "text": "−0.01 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "theta0",
+     "outcome": "sr",
+     "rho": 2.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--sr--theta1--rho2.0",
+   "label": "Pension design (θ = 1)",
+   "series": "ρ = 2",
+   "panel": "Savings over GDP",
+   "value": 0.157285886,
+   "text": "+0.16 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "theta1",
+     "outcome": "sr",
+     "rho": 2.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--sr--acute--rho2.0",
+   "label": "Ageing (acute)",
+   "series": "ρ = 2",
+   "panel": "Savings over GDP",
+   "value": -1.783539929,
+   "text": "−1.78 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "sr",
+     "rho": 2.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--sr--mild--rho2.0",
+   "label": "Ageing (mild)",
+   "series": "ρ = 2",
+   "panel": "Savings over GDP",
+   "value": -0.8726034692,
+   "text": "−0.87 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "mild",
+     "outcome": "sr",
+     "rho": 2.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--sr--income--rho2.0",
+   "label": "French income distr.",
+   "series": "ρ = 2",
+   "panel": "Savings over GDP",
+   "value": 0.2726439839,
+   "text": "+0.27 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "sr",
+     "rho": 2.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--sr--voting--rho2.0",
+   "label": "French voting",
+   "series": "ρ = 2",
+   "panel": "Savings over GDP",
+   "value": -0.5800631922,
+   "text": "−0.58 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "sr",
+     "rho": 2.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--sr--leisure--rho2.0",
+   "label": "French leisure",
+   "series": "ρ = 2",
+   "panel": "Savings over GDP",
+   "value": -6.855149571e-05,
+   "text": "−0.0001 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "sr",
+     "rho": 2.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--workweek--theta0--rho0.5",
+   "label": "Pension design (θ = 0)",
+   "series": "ρ = 0.5",
+   "panel": "Workweek",
+   "value": -1.72027232,
+   "text": "−1.72 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "theta0",
+     "outcome": "workweek",
+     "rho": 0.5
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--workweek--theta1--rho0.5",
+   "label": "Pension design (θ = 1)",
+   "series": "ρ = 0.5",
+   "panel": "Workweek",
+   "value": 1.753639251,
+   "text": "+1.75 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "theta1",
+     "outcome": "workweek",
+     "rho": 0.5
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--workweek--acute--rho0.5",
+   "label": "Ageing (acute)",
+   "series": "ρ = 0.5",
+   "panel": "Workweek",
+   "value": -0.6241007381,
+   "text": "−0.62 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "workweek",
+     "rho": 0.5
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--workweek--mild--rho0.5",
+   "label": "Ageing (mild)",
+   "series": "ρ = 0.5",
+   "panel": "Workweek",
+   "value": -0.2494541553,
+   "text": "−0.25 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "mild",
+     "outcome": "workweek",
+     "rho": 0.5
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--workweek--income--rho0.5",
+   "label": "French income distr.",
+   "series": "ρ = 0.5",
+   "panel": "Workweek",
+   "value": 1.391031624,
+   "text": "+1.39 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "workweek",
+     "rho": 0.5
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--workweek--voting--rho0.5",
+   "label": "French voting",
+   "series": "ρ = 0.5",
+   "panel": "Workweek",
+   "value": -0.1470768322,
+   "text": "−0.15 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "workweek",
+     "rho": 0.5
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--workweek--leisure--rho0.5",
+   "label": "French leisure",
+   "series": "ρ = 0.5",
+   "panel": "Workweek",
+   "value": -4.014820442,
+   "text": "−4.01 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "workweek",
+     "rho": 0.5
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--workweek--theta0--rho1.0",
+   "label": "Pension design (θ = 0)",
+   "series": "ρ = 1, the paper's",
+   "panel": "Workweek",
+   "value": -1.256672628,
+   "text": "−1.26 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "theta0",
+     "outcome": "workweek",
+     "rho": 1.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--workweek--theta1--rho1.0",
+   "label": "Pension design (θ = 1)",
+   "series": "ρ = 1, the paper's",
+   "panel": "Workweek",
+   "value": 1.142317158,
+   "text": "+1.14 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "theta1",
+     "outcome": "workweek",
+     "rho": 1.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--workweek--acute--rho1.0",
+   "label": "Ageing (acute)",
+   "series": "ρ = 1, the paper's",
+   "panel": "Workweek",
+   "value": -0.6846115905,
+   "text": "−0.68 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "workweek",
+     "rho": 1.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--workweek--mild--rho1.0",
+   "label": "Ageing (mild)",
+   "series": "ρ = 1, the paper's",
+   "panel": "Workweek",
+   "value": -0.2904276438,
+   "text": "−0.29 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "mild",
+     "outcome": "workweek",
+     "rho": 1.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--workweek--income--rho1.0",
+   "label": "French income distr.",
+   "series": "ρ = 1, the paper's",
+   "panel": "Workweek",
+   "value": 1.15347444,
+   "text": "+1.15 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "workweek",
+     "rho": 1.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--workweek--voting--rho1.0",
+   "label": "French voting",
+   "series": "ρ = 1, the paper's",
+   "panel": "Workweek",
+   "value": -0.3311430965,
+   "text": "−0.33 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "workweek",
+     "rho": 1.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--workweek--leisure--rho1.0",
+   "label": "French leisure",
+   "series": "ρ = 1, the paper's",
+   "panel": "Workweek",
+   "value": -4.004805856,
+   "text": "−4.00 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "workweek",
+     "rho": 1.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--workweek--theta0--rho2.0",
+   "label": "Pension design (θ = 0)",
+   "series": "ρ = 2",
+   "panel": "Workweek",
+   "value": -0.6524383429,
+   "text": "−0.65 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "theta0",
+     "outcome": "workweek",
+     "rho": 2.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--workweek--theta1--rho2.0",
+   "label": "Pension design (θ = 1)",
+   "series": "ρ = 2",
+   "panel": "Workweek",
+   "value": 0.583802698,
+   "text": "+0.58 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "theta1",
+     "outcome": "workweek",
+     "rho": 2.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--workweek--acute--rho2.0",
+   "label": "Ageing (acute)",
+   "series": "ρ = 2",
+   "panel": "Workweek",
+   "value": -0.6627383703,
+   "text": "−0.66 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "workweek",
+     "rho": 2.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--workweek--mild--rho2.0",
+   "label": "Ageing (mild)",
+   "series": "ρ = 2",
+   "panel": "Workweek",
+   "value": -0.2928963772,
+   "text": "−0.29 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "mild",
+     "outcome": "workweek",
+     "rho": 2.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--workweek--income--rho2.0",
+   "label": "French income distr.",
+   "series": "ρ = 2",
+   "panel": "Workweek",
+   "value": 0.9184238253,
+   "text": "+0.92 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "workweek",
+     "rho": 2.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--workweek--voting--rho2.0",
+   "label": "French voting",
+   "series": "ρ = 2",
+   "panel": "Workweek",
+   "value": -0.4917778746,
+   "text": "−0.49 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "workweek",
+     "rho": 2.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--rho--workweek--leisure--rho2.0",
+   "label": "French leisure",
+   "series": "ρ = 2",
+   "panel": "Workweek",
+   "value": -4.001561534,
+   "text": "−4.00 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "workweek",
+     "rho": 2.0
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--tau--theta0--xi0.2",
+   "label": "Pension design (θ = 0)",
+   "series": "ξ = 0.2",
+   "panel": "Tax rate",
+   "value": 3.160005516,
+   "text": "+3.16 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "theta0",
+     "outcome": "tau",
+     "xi": 0.2
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--tau--theta1--xi0.2",
+   "label": "Pension design (θ = 1)",
+   "series": "ξ = 0.2",
+   "panel": "Tax rate",
+   "value": -3.643270728,
+   "text": "−3.64 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "theta1",
+     "outcome": "tau",
+     "xi": 0.2
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--tau--acute--xi0.2",
+   "label": "Ageing (acute)",
+   "series": "ξ = 0.2",
+   "panel": "Tax rate",
+   "value": 8.948484023,
+   "text": "+8.95 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "tau",
+     "xi": 0.2
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--tau--mild--xi0.2",
+   "label": "Ageing (mild)",
+   "series": "ξ = 0.2",
+   "panel": "Tax rate",
+   "value": 4.108336751,
+   "text": "+4.11 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "mild",
+     "outcome": "tau",
+     "xi": 0.2
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--tau--income--xi0.2",
+   "label": "French income distr.",
+   "series": "ξ = 0.2",
+   "panel": "Tax rate",
+   "value": -2.03972154,
+   "text": "−2.04 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "income",
+     "outcome": "tau",
+     "xi": 0.2
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--tau--voting--xi0.2",
+   "label": "French voting",
+   "series": "ξ = 0.2",
+   "panel": "Tax rate",
+   "value": 1.478863627,
+   "text": "+1.48 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "voting",
+     "outcome": "tau",
+     "xi": 0.2
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--tau--leisure--xi0.2",
+   "label": "French leisure",
+   "series": "ξ = 0.2",
+   "panel": "Tax rate",
+   "value": 1.065814104e-14,
+   "text": "0.0000 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "leisure",
+     "outcome": "tau",
+     "xi": 0.2
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--tau--theta0--xi0.3",
+   "label": "Pension design (θ = 0)",
+   "series": "ξ = 0.3, the paper's",
+   "panel": "Tax rate",
+   "value": 3.070360774,
+   "text": "+3.07 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "theta0",
+     "outcome": "tau",
+     "xi": 0.3
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--tau--theta1--xi0.3",
+   "label": "Pension design (θ = 1)",
+   "series": "ξ = 0.3, the paper's",
+   "panel": "Tax rate",
+   "value": -3.604468823,
+   "text": "−3.60 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "theta1",
+     "outcome": "tau",
+     "xi": 0.3
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--tau--acute--xi0.3",
+   "label": "Ageing (acute)",
+   "series": "ξ = 0.3, the paper's",
+   "panel": "Tax rate",
+   "value": 8.562095392,
+   "text": "+8.56 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "tau",
+     "xi": 0.3
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--tau--mild--xi0.3",
+   "label": "Ageing (mild)",
+   "series": "ξ = 0.3, the paper's",
+   "panel": "Tax rate",
+   "value": 3.943404661,
+   "text": "+3.94 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "mild",
+     "outcome": "tau",
+     "xi": 0.3
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--tau--income--xi0.3",
+   "label": "French income distr.",
+   "series": "ξ = 0.3, the paper's",
+   "panel": "Tax rate",
+   "value": -2.015791352,
+   "text": "−2.02 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "income",
+     "outcome": "tau",
+     "xi": 0.3
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--tau--voting--xi0.3",
+   "label": "French voting",
+   "series": "ξ = 0.3, the paper's",
+   "panel": "Tax rate",
+   "value": 1.464745399,
+   "text": "+1.46 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "voting",
+     "outcome": "tau",
+     "xi": 0.3
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--tau--leisure--xi0.3",
+   "label": "French leisure",
+   "series": "ξ = 0.3, the paper's",
+   "panel": "Tax rate",
+   "value": -1.065814104e-14,
+   "text": "0.0000 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "leisure",
+     "outcome": "tau",
+     "xi": 0.3
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--tau--theta0--xi0.4",
+   "label": "Pension design (θ = 0)",
+   "series": "ξ = 0.4",
+   "panel": "Tax rate",
+   "value": 2.983331201,
+   "text": "+2.98 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "theta0",
+     "outcome": "tau",
+     "xi": 0.4
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--tau--theta1--xi0.4",
+   "label": "Pension design (θ = 1)",
+   "series": "ξ = 0.4",
+   "panel": "Tax rate",
+   "value": -3.566008793,
+   "text": "−3.57 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "theta1",
+     "outcome": "tau",
+     "xi": 0.4
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--tau--acute--xi0.4",
+   "label": "Ageing (acute)",
+   "series": "ξ = 0.4",
+   "panel": "Tax rate",
+   "value": 8.200460596,
+   "text": "+8.20 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "tau",
+     "xi": 0.4
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--tau--mild--xi0.4",
+   "label": "Ageing (mild)",
+   "series": "ξ = 0.4",
+   "panel": "Tax rate",
+   "value": 3.788123653,
+   "text": "+3.79 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "mild",
+     "outcome": "tau",
+     "xi": 0.4
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--tau--income--xi0.4",
+   "label": "French income distr.",
+   "series": "ξ = 0.4",
+   "panel": "Tax rate",
+   "value": -1.992158599,
+   "text": "−1.99 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "income",
+     "outcome": "tau",
+     "xi": 0.4
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--tau--voting--xi0.4",
+   "label": "French voting",
+   "series": "ξ = 0.4",
+   "panel": "Tax rate",
+   "value": 1.450813486,
+   "text": "+1.45 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "voting",
+     "outcome": "tau",
+     "xi": 0.4
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--tau--leisure--xi0.4",
+   "label": "French leisure",
+   "series": "ξ = 0.4",
+   "panel": "Tax rate",
+   "value": -1.065814104e-14,
+   "text": "0.0000 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "leisure",
+     "outcome": "tau",
+     "xi": 0.4
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--sr--theta0--xi0.2",
+   "label": "Pension design (θ = 0)",
+   "series": "ξ = 0.2",
+   "panel": "Savings over GDP",
+   "value": -0.906547009,
+   "text": "−0.91 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "theta0",
+     "outcome": "sr",
+     "xi": 0.2
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--sr--theta1--xi0.2",
+   "label": "Pension design (θ = 1)",
+   "series": "ξ = 0.2",
+   "panel": "Savings over GDP",
+   "value": 1.258714571,
+   "text": "+1.26 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "theta1",
+     "outcome": "sr",
+     "xi": 0.2
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--sr--acute--xi0.2",
+   "label": "Ageing (acute)",
+   "series": "ξ = 0.2",
+   "panel": "Savings over GDP",
+   "value": -2.109195013,
+   "text": "−2.11 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "sr",
+     "xi": 0.2
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--sr--mild--xi0.2",
+   "label": "Ageing (mild)",
+   "series": "ξ = 0.2",
+   "panel": "Savings over GDP",
+   "value": -1.00694486,
+   "text": "−1.01 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "mild",
+     "outcome": "sr",
+     "xi": 0.2
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--sr--income--xi0.2",
+   "label": "French income distr.",
+   "series": "ξ = 0.2",
+   "panel": "Savings over GDP",
+   "value": 0.7516463984,
+   "text": "+0.75 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "income",
+     "outcome": "sr",
+     "xi": 0.2
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--sr--voting--xi0.2",
+   "label": "French voting",
+   "series": "ξ = 0.2",
+   "panel": "Savings over GDP",
+   "value": -0.5269641792,
+   "text": "−0.53 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "voting",
+     "outcome": "sr",
+     "xi": 0.2
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--sr--leisure--xi0.2",
+   "label": "French leisure",
+   "series": "ξ = 0.2",
+   "panel": "Savings over GDP",
+   "value": 1.511310188e-09,
+   "text": "0.0000 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "leisure",
+     "outcome": "sr",
+     "xi": 0.2
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--sr--theta0--xi0.3",
+   "label": "Pension design (θ = 0)",
+   "series": "ξ = 0.3, the paper's",
+   "panel": "Savings over GDP",
+   "value": -0.7916442599,
+   "text": "−0.79 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "theta0",
+     "outcome": "sr",
+     "xi": 0.3
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--sr--theta1--xi0.3",
+   "label": "Pension design (θ = 1)",
+   "series": "ξ = 0.3, the paper's",
+   "panel": "Savings over GDP",
+   "value": 1.183941019,
+   "text": "+1.18 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "theta1",
+     "outcome": "sr",
+     "xi": 0.3
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--sr--acute--xi0.3",
+   "label": "Ageing (acute)",
+   "series": "ξ = 0.3, the paper's",
+   "panel": "Savings over GDP",
+   "value": -2.02347291,
+   "text": "−2.02 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "sr",
+     "xi": 0.3
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--sr--mild--xi0.3",
+   "label": "Ageing (mild)",
+   "series": "ξ = 0.3, the paper's",
+   "panel": "Savings over GDP",
+   "value": -0.9670329891,
+   "text": "−0.97 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "mild",
+     "outcome": "sr",
+     "xi": 0.3
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--sr--income--xi0.3",
+   "label": "French income distr.",
+   "series": "ξ = 0.3, the paper's",
+   "panel": "Savings over GDP",
+   "value": 0.7396900808,
+   "text": "+0.74 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "income",
+     "outcome": "sr",
+     "xi": 0.3
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--sr--voting--xi0.3",
+   "label": "French voting",
+   "series": "ξ = 0.3, the paper's",
+   "panel": "Savings over GDP",
+   "value": -0.5206362867,
+   "text": "−0.52 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "voting",
+     "outcome": "sr",
+     "xi": 0.3
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--sr--leisure--xi0.3",
+   "label": "French leisure",
+   "series": "ξ = 0.3, the paper's",
+   "panel": "Savings over GDP",
+   "value": 1.500319868e-09,
+   "text": "0.0000 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "leisure",
+     "outcome": "sr",
+     "xi": 0.3
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--sr--theta0--xi0.4",
+   "label": "Pension design (θ = 0)",
+   "series": "ξ = 0.4",
+   "panel": "Savings over GDP",
+   "value": -0.6768716495,
+   "text": "−0.68 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "theta0",
+     "outcome": "sr",
+     "xi": 0.4
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--sr--theta1--xi0.4",
+   "label": "Pension design (θ = 1)",
+   "series": "ξ = 0.4",
+   "panel": "Savings over GDP",
+   "value": 1.109939889,
+   "text": "+1.11 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "theta1",
+     "outcome": "sr",
+     "xi": 0.4
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--sr--acute--xi0.4",
+   "label": "Ageing (acute)",
+   "series": "ξ = 0.4",
+   "panel": "Savings over GDP",
+   "value": -1.942191393,
+   "text": "−1.94 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "sr",
+     "xi": 0.4
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--sr--mild--xi0.4",
+   "label": "Ageing (mild)",
+   "series": "ξ = 0.4",
+   "panel": "Savings over GDP",
+   "value": -0.929113902,
+   "text": "−0.93 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "mild",
+     "outcome": "sr",
+     "xi": 0.4
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--sr--income--xi0.4",
+   "label": "French income distr.",
+   "series": "ξ = 0.4",
+   "panel": "Savings over GDP",
+   "value": 0.7276604002,
+   "text": "+0.73 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "income",
+     "outcome": "sr",
+     "xi": 0.4
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--sr--voting--xi0.4",
+   "label": "French voting",
+   "series": "ξ = 0.4",
+   "panel": "Savings over GDP",
+   "value": -0.5141686575,
+   "text": "−0.51 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "voting",
+     "outcome": "sr",
+     "xi": 0.4
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--sr--leisure--xi0.4",
+   "label": "French leisure",
+   "series": "ξ = 0.4",
+   "panel": "Savings over GDP",
+   "value": 1.477690859e-09,
+   "text": "0.0000 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "leisure",
+     "outcome": "sr",
+     "xi": 0.4
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--workweek--theta0--xi0.2",
+   "label": "Pension design (θ = 0)",
+   "series": "ξ = 0.2",
+   "panel": "Workweek",
+   "value": -0.8792347596,
+   "text": "−0.88 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "theta0",
+     "outcome": "workweek",
+     "xi": 0.2
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--workweek--theta1--xi0.2",
+   "label": "Pension design (θ = 1)",
+   "series": "ξ = 0.2",
+   "panel": "Workweek",
+   "value": 0.7804241488,
+   "text": "+0.78 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "theta1",
+     "outcome": "workweek",
+     "xi": 0.2
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--workweek--acute--xi0.2",
+   "label": "Ageing (acute)",
+   "series": "ξ = 0.2",
+   "panel": "Workweek",
+   "value": -0.5351427275,
+   "text": "−0.54 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "workweek",
+     "xi": 0.2
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--workweek--mild--xi0.2",
+   "label": "Ageing (mild)",
+   "series": "ξ = 0.2",
+   "panel": "Workweek",
+   "value": -0.2263547859,
+   "text": "−0.23 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "mild",
+     "outcome": "workweek",
+     "xi": 0.2
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--workweek--income--xi0.2",
+   "label": "French income distr.",
+   "series": "ξ = 0.2",
+   "panel": "Workweek",
+   "value": 0.8496000956,
+   "text": "+0.85 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "income",
+     "outcome": "workweek",
+     "xi": 0.2
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--workweek--voting--xi0.2",
+   "label": "French voting",
+   "series": "ξ = 0.2",
+   "panel": "Workweek",
+   "value": -0.2247074034,
+   "text": "−0.22 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "voting",
+     "outcome": "workweek",
+     "xi": 0.2
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--workweek--leisure--xi0.2",
+   "label": "French leisure",
+   "series": "ξ = 0.2",
+   "panel": "Workweek",
+   "value": -4.125715128,
+   "text": "−4.13 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "leisure",
+     "outcome": "workweek",
+     "xi": 0.2
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--workweek--theta0--xi0.3",
+   "label": "Pension design (θ = 0)",
+   "series": "ξ = 0.3, the paper's",
+   "panel": "Workweek",
+   "value": -1.256672628,
+   "text": "−1.26 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "theta0",
+     "outcome": "workweek",
+     "xi": 0.3
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--workweek--theta1--xi0.3",
+   "label": "Pension design (θ = 1)",
+   "series": "ξ = 0.3, the paper's",
+   "panel": "Workweek",
+   "value": 1.142317158,
+   "text": "+1.14 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "theta1",
+     "outcome": "workweek",
+     "xi": 0.3
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--workweek--acute--xi0.3",
+   "label": "Ageing (acute)",
+   "series": "ξ = 0.3, the paper's",
+   "panel": "Workweek",
+   "value": -0.6846115906,
+   "text": "−0.68 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "workweek",
+     "xi": 0.3
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--workweek--mild--xi0.3",
+   "label": "Ageing (mild)",
+   "series": "ξ = 0.3, the paper's",
+   "panel": "Workweek",
+   "value": -0.2904276439,
+   "text": "−0.29 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "mild",
+     "outcome": "workweek",
+     "xi": 0.3
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--workweek--income--xi0.3",
+   "label": "French income distr.",
+   "series": "ξ = 0.3, the paper's",
+   "panel": "Workweek",
+   "value": 1.15347444,
+   "text": "+1.15 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "income",
+     "outcome": "workweek",
+     "xi": 0.3
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--workweek--voting--xi0.3",
+   "label": "French voting",
+   "series": "ξ = 0.3, the paper's",
+   "panel": "Workweek",
+   "value": -0.3311430966,
+   "text": "−0.33 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "voting",
+     "outcome": "workweek",
+     "xi": 0.3
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--workweek--leisure--xi0.3",
+   "label": "French leisure",
+   "series": "ξ = 0.3, the paper's",
+   "panel": "Workweek",
+   "value": -4.004805857,
+   "text": "−4.00 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "leisure",
+     "outcome": "workweek",
+     "xi": 0.3
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--workweek--theta0--xi0.4",
+   "label": "Pension design (θ = 0)",
+   "series": "ξ = 0.4",
+   "panel": "Workweek",
+   "value": -1.596295574,
+   "text": "−1.60 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "theta0",
+     "outcome": "workweek",
+     "xi": 0.4
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--workweek--theta1--xi0.4",
+   "label": "Pension design (θ = 1)",
+   "series": "ξ = 0.4",
+   "panel": "Workweek",
+   "value": 1.485916077,
+   "text": "+1.49 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "theta1",
+     "outcome": "workweek",
+     "xi": 0.4
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--workweek--acute--xi0.4",
+   "label": "Ageing (acute)",
+   "series": "ξ = 0.4",
+   "panel": "Workweek",
+   "value": -0.7666183901,
+   "text": "−0.77 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "workweek",
+     "xi": 0.4
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--workweek--mild--xi0.4",
+   "label": "Ageing (mild)",
+   "series": "ξ = 0.4",
+   "panel": "Workweek",
+   "value": -0.3258376775,
+   "text": "−0.33 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "mild",
+     "outcome": "workweek",
+     "xi": 0.4
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--workweek--income--xi0.4",
+   "label": "French income distr.",
+   "series": "ξ = 0.4",
+   "panel": "Workweek",
+   "value": 1.406031582,
+   "text": "+1.41 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "income",
+     "outcome": "workweek",
+     "xi": 0.4
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--workweek--voting--xi0.4",
+   "label": "French voting",
+   "series": "ξ = 0.4",
+   "panel": "Workweek",
+   "value": -0.4338321009,
+   "text": "−0.43 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "voting",
+     "outcome": "workweek",
+     "xi": 0.4
+    }
+   }
+  },
+  {
+   "id": "OECD_Frisch_print--xi--workweek--leisure--xi0.4",
+   "label": "French leisure",
+   "series": "ξ = 0.4",
+   "panel": "Workweek",
+   "value": -3.83847214,
+   "text": "−3.84 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "OECD_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "calibration": "commonX",
+     "effect": "full",
+     "source": "xi",
+     "scenario": "leisure",
+     "outcome": "workweek",
+     "xi": 0.4
+    }
+   }
+  }
+ ]
+}

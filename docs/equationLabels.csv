@@ -362,60 +362,60 @@ tab:data:inputs,tab:data:inputs,,table,1,108,
 tab:data:tiers,tab:data:tiers,,table,2,109,
 tab:data:topups,tab:data:topups,,table,3,110,
 tab:data:variants,tab:data:variants,,table,4,111,
-app:EE,app:EE,paper,section,A,36,Economic equilibrium
-app:EE:CRRA,app:EE:CRRA,paper,subsection,A.1,36,With CRRA-GHH preferences
-app:EE:LOG,app:EE:LOG,paper,subsection,A.2,38,With log-GHH preferences
-app:EPH,app:EPH,paper,section,E,56,Calibration – Argentina
-app:EPH:vectorX,app:EPH:vectorX,paper,Xi,E.5,60,
-app:PEE,app:PEE,paper,section,B,39,Politico-economic equilibrium
-app:PEE:LOG,app:PEE:LOG,paper,subsection,B.1,39,Proof of proposition prop:LOG:PEE
-app:PEE:LOG_s0,app:PEE:LOG_s0,paper,subsection,B.2,45,Informal savings and CRRA preferences
-app:T,app:T,paper,section,D,54,Terminal states and numerical checks
-app:US,app:US,paper,section,F,60,Calibration – the U.S. and France
-app:esc,app:esc,paper,section,C,46,Endogenous pension design
-app:esc:corner,app:esc:corner,paper,subsection,C.1,46,Costless redistribution
-app:esc:cost,app:esc:cost,paper,subsection,C.2,47,The deadweight cost of redistribution
-app:esc:equilibrium,app:esc:equilibrium,paper,subsection,C.3,51,The equilibrium with the cost
-app:esc:log,app:esc:log,paper,subsection,C.4,52,The design choice under log preferences
-app:oecd26,app:oecd26,paper,section,G,62,The OECD cross-section
-app:oecd26:anchor,app:oecd26:anchor,paper,subsection,G.2,64,The U.S. at this data
-app:oecd26:data,app:oecd26:data,paper,subsection,G.1,62,Sample and data
-app:oecd26:layer2,app:oecd26:layer2,paper,subsection,G.3,65,Each country's political weight
+app:EE,app:EE,paper,section,A,38,Economic equilibrium
+app:EE:CRRA,app:EE:CRRA,paper,subsection,A.1,38,With CRRA-GHH preferences
+app:EE:LOG,app:EE:LOG,paper,subsection,A.2,40,With log-GHH preferences
+app:EPH,app:EPH,paper,section,E,58,Calibration – Argentina
+app:EPH:vectorX,app:EPH:vectorX,paper,Xi,E.5,62,
+app:PEE,app:PEE,paper,section,B,41,Politico-economic equilibrium
+app:PEE:LOG,app:PEE:LOG,paper,subsection,B.1,41,Proof of proposition prop:LOG:PEE
+app:PEE:LOG_s0,app:PEE:LOG_s0,paper,subsection,B.2,47,Informal savings and CRRA preferences
+app:T,app:T,paper,section,D,56,Terminal states and numerical checks
+app:US,app:US,paper,section,F,62,Calibration – the U.S. and France
+app:esc,app:esc,paper,section,C,48,Endogenous pension design
+app:esc:corner,app:esc:corner,paper,subsection,C.1,48,Costless redistribution
+app:esc:cost,app:esc:cost,paper,subsection,C.2,49,The deadweight cost of redistribution
+app:esc:equilibrium,app:esc:equilibrium,paper,subsection,C.3,53,The equilibrium with the cost
+app:esc:log,app:esc:log,paper,subsection,C.4,54,The design choice under log preferences
+app:oecd26,app:oecd26,paper,section,G,64,The OECD cross-section
+app:oecd26:anchor,app:oecd26:anchor,paper,subsection,G.2,66,The U.S. at this data
+app:oecd26:data,app:oecd26:data,paper,subsection,G.1,64,Sample and data
+app:oecd26:layer2,app:oecd26:layer2,paper,subsection,G.3,67,Each country's political weight
 def:PEE,def:PEE,paper,definition,1,10,
-eq:EE:c,eq:EE:c,paper,equation,A6,37,
-eq:LOG:E10,eq:LOG:E10,paper,equation,B3,40,
-eq:LOG:E1i,eq:LOG:E1i,paper,equation,B4,40,
-eq:LOG:E20,eq:LOG:E20,paper,equation,B1,40,
-eq:LOG:E2i,eq:LOG:E2i,paper,equation,B2,40,
-eq:LOG:E2sigma,eq:LOG:E2sigma,paper,equation,B5,40,
+eq:EE:c,eq:EE:c,paper,equation,A6,39,
+eq:LOG:E10,eq:LOG:E10,paper,equation,B3,42,
+eq:LOG:E1i,eq:LOG:E1i,paper,equation,B4,42,
+eq:LOG:E20,eq:LOG:E20,paper,equation,B1,42,
+eq:LOG:E2i,eq:LOG:E2i,paper,equation,B2,42,
+eq:LOG:E2sigma,eq:LOG:E2sigma,paper,equation,B5,42,
 eq:LOG:PolObj,eq:LOG:PolObj,paper,equation,14,13,
-eq:LOG:epsCondition,eq:LOG:epsCondition,paper,equation,B9,44,
+eq:LOG:epsCondition,eq:LOG:epsCondition,paper,equation,B9,46,
 eq:LOG:formalSol_i,eq:LOG:formalSol_i,paper,equation,11,11,
-eq:LOG:nuCondition,eq:LOG:nuCondition,paper,equation,B7,42,
-eq:LOG:nuEffect,eq:LOG:nuEffect,paper,equation,B6,42,
-eq:LOG:repAgentTax,eq:LOG:repAgentTax,paper,equation,B10,45,
-eq:LOG:thetaEffect,eq:LOG:thetaEffect,paper,equation,B8,43,
+eq:LOG:nuCondition,eq:LOG:nuCondition,paper,equation,B7,44,
+eq:LOG:nuEffect,eq:LOG:nuEffect,paper,equation,B6,44,
+eq:LOG:repAgentTax,eq:LOG:repAgentTax,paper,equation,B10,47,
+eq:LOG:thetaEffect,eq:LOG:thetaEffect,paper,equation,B8,45,
 eq:benefit,eq:benefit,paper,equation,8c,9,
-eq:calibration_eta,eq:calibration_eta,paper,equation,E1,59,
-eq:esc:E2,eq:esc:E2,paper,equation,C10,52,
+eq:calibration_eta,eq:calibration_eta,paper,equation,E1,61,
+eq:esc:E2,eq:esc:E2,paper,equation,C10,54,
 eq:esc:budget,eq:esc:budget,paper,equation,17,27,
-eq:esc:expansion,eq:esc:expansion,paper,equation,C3,48,
-eq:esc:fk,eq:esc:fk,paper,equation,C8,50,
-eq:esc:ftheta,eq:esc:ftheta,paper,equation,C11,52,
+eq:esc:expansion,eq:esc:expansion,paper,equation,C3,50,
+eq:esc:fk,eq:esc:fk,paper,equation,C8,52,
+eq:esc:ftheta,eq:esc:ftheta,paper,equation,C11,54,
 eq:esc:implicitTax,eq:esc:implicitTax,paper,equation,16,27,
-eq:esc:leadFOC,eq:esc:leadFOC,paper,equation,C1,47,
-eq:esc:lossShare,eq:esc:lossShare,paper,equation,C4,49,
-eq:esc:lossShareKappa,eq:esc:lossShareKappa,paper,equation,C7,49,
-eq:esc:lossShareLinear,eq:esc:lossShareLinear,paper,equation,C5,49,
-eq:esc:pi,eq:esc:pi,paper,equation,C9,51,
-eq:esc:separability,eq:esc:separability,paper,equation,C13,53,
-eq:esc:separabilityTerms,eq:esc:separabilityTerms,paper,equation,C12,52,
+eq:esc:leadFOC,eq:esc:leadFOC,paper,equation,C1,49,
+eq:esc:lossShare,eq:esc:lossShare,paper,equation,C4,51,
+eq:esc:lossShareKappa,eq:esc:lossShareKappa,paper,equation,C7,51,
+eq:esc:lossShareLinear,eq:esc:lossShareLinear,paper,equation,C5,51,
+eq:esc:pi,eq:esc:pi,paper,equation,C9,53,
+eq:esc:separability,eq:esc:separability,paper,equation,C13,55,
+eq:esc:separabilityTerms,eq:esc:separabilityTerms,paper,equation,C12,54,
 eq:esc:seqFOC,eq:esc:seqFOC,paper,equation,15,26,
-eq:esc:transfer,eq:esc:transfer,paper,equation,C2,48,
-eq:esc:wedge,eq:esc:wedge,paper,equation,C6,49,
+eq:esc:transfer,eq:esc:transfer,paper,equation,C2,50,
+eq:esc:wedge,eq:esc:wedge,paper,equation,C6,51,
 eq:factorPrices,eq:factorPrices,paper,equation,3,7,
-eq:h,eq:h,paper,equation,A3,37,
-eq:hi_h,eq:hi_h,paper,equation,A1,36,
+eq:h,eq:h,paper,equation,A3,39,
+eq:hi_h,eq:hi_h,paper,equation,A1,38,
 eq:householdChoices,eq:householdChoices,paper,equation,7,8,
 eq:model:BC,eq:model:BC,paper,equation,5,7,
 eq:model:aggStates,eq:model:aggStates,paper,equation,1,6,
@@ -424,9 +424,9 @@ eq:model:governmentBudget,eq:model:governmentBudget,paper,equation,8,9,
 eq:model:informalEuler,eq:model:informalEuler,paper,equation,6d,8,
 eq:model:lawOfMotion_General,eq:model:lawOfMotion_General,paper,equation,9,10,
 eq:production,eq:production,paper,equation,2,7,
-eq:s,eq:s,paper,equation,A2,37,
-eq:s0_s,eq:s0_s,paper,equation,A5,37,
-eq:si_s,eq:si_s,paper,equation,A4,37,
+eq:s,eq:s,paper,equation,A2,39,
+eq:s0_s,eq:s0_s,paper,equation,A5,39,
+eq:si_s,eq:si_s,paper,equation,A4,39,
 fig:ARG:EffectOfCRRA,fig:ARG:EffectOfCRRA,paper,figure,3,20,
 fig:Arg,fig:Arg,paper,figure,2,17,
 fig:OECD26:layer1,fig:OECD26:layer1,paper,figure,7,32,
@@ -437,9 +437,9 @@ fig:US:overview,fig:US:overview,paper,figure,4,23,
 fig:US_ESC:overview,fig:US_ESC:overview,paper,figure,6,30,
 prop:LOG:EE,prop:LOG:EE,paper,proposition,1,12,
 prop:LOG:PEE,prop:LOG:PEE,paper,proposition,2,13,
-prop:PEE:unique,prop:PEE:unique,paper,lemma,1,41,
+prop:PEE:unique,prop:PEE:unique,paper,lemma,1,43,
 prop:esc:corner,prop:esc:corner,paper,proposition,3,26,
-prop:esc:separability,prop:esc:separability,paper,corollary,1,53,
+prop:esc:separability,prop:esc:separability,paper,corollary,1,55,
 sec:LOG,sec:LOG,paper,section,3,11,Logarithmic-GHH Preferences
 sec:argentina,sec:argentina,paper,section,5,16,Pension System Reform in Argentina
 sec:conclu,sec:conclu,paper,section,8,33,Conclusions
@@ -458,10 +458,10 @@ sec:oecd,sec:oecd,paper,section,6,21,Social Security in Rich OECD Countries
 sec:quant:OECD,sec:quant:OECD,paper,section,6,21,Social Security in Rich OECD Countries
 table:Arg:Calib,table:Arg:Calib,paper,table,1,18,
 table:Argentina:Universal,table:Argentina:Universal,paper,table,2,19,
-table:OECD26:omega,table:OECD26:omega,paper,table,9,66,
+table:OECD26:omega,table:OECD26:omega,paper,table,9,68,
 table:OECD26:slopes,table:OECD26:slopes,paper,table,5,33,
-table:T:Residuals,table:T:Residuals,paper,table,6,56,
+table:T:Residuals,table:T:Residuals,paper,table,6,58,
 table:US:CalibUSFR,table:US:CalibUSFR,paper,table,3,22,
 table:US_ESC:calibration,table:US_ESC:calibration,paper,table,4,29,
-table:a_US:CalibFR,table:a_US:CalibFR,paper,table,8,62,
-table:a_US:CalibUS,table:a_US:CalibUS,paper,table,7,61,
+table:a_US:CalibFR,table:a_US:CalibFR,paper,table,8,64,
+table:a_US:CalibUS,table:a_US:CalibUS,paper,table,7,63,

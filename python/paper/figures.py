@@ -276,3 +276,31 @@ def argCrraLog(longRun = 1, commonX = None):
     fig.legend(handles, labels, loc = 'outside lower center', ncol = 2, frameon = False,
                fontsize = 9, labelcolor = INK['secondary'])
     return _save(fig, name, marks)
+
+
+# ---------------------------------------------------------------------------------------------------
+# Figure \ref{fig:Arg}: pension coverage in Argentina, from data alone (no model output).
+# ---------------------------------------------------------------------------------------------------
+ARGCOVERAGE = os.path.join(C.DATA, 'argentinaCoverage.csv')
+ARGCOVERAGE_YEARS = (2001, 2014)
+
+
+def argCoverage():
+    r""" Figure \ref{fig:Arg}: beneficiaries of the national pension system (SIPA) and of non-contributive old-age
+    pensions, annual averages in millions, over ARGCOVERAGE_YEARS (data/argentinaCoverage.csv, the second column of
+    Cetrángolo and Grushka 2020, table 6; the file also holds 2015-2017 and the population aged 65 and over). """
+    import pandas as pd
+    df = pd.read_csv(D._need(ARGCOVERAGE))
+    df = df[df['year'].between(*ARGCOVERAGE_YEARS)]
+    fig, ax = plt.subplots(figsize = (4.4, 2.9), constrained_layout = True)
+    _panel(ax, '', 'Beneficiaries, millions')
+    marks = []
+    for year, v in zip(df['year'], df['beneficiaries']/1e6):
+        gid = markId('ARG_Coverage', int(year))
+        ax.plot([year], [v], marker = 'o', markersize = MS - 1.5, color = SERIES[0], linestyle = 'none', gid = gid,
+                zorder = 3)
+        marks.append(mark(gid, str(int(year)), v, '{:.2f} million'.format(v), panel = 'Beneficiaries'))
+    ax.plot(df['year'], df['beneficiaries']/1e6, color = SERIES[0], linewidth = LW, zorder = 2)
+    ax.set_xticks(range(ARGCOVERAGE_YEARS[0], ARGCOVERAGE_YEARS[1] + 1, 2))
+    ax.grid(True, axis = 'x', color = INK['grid'], linewidth = 0.8)
+    return _save(fig, 'ARG_Coverage', marks)

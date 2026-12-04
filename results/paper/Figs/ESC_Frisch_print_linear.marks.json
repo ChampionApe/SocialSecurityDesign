@@ -1,0 +1,2885 @@
+{
+ "figure": "ESC_Frisch_print_linear",
+ "marks": [
+  {
+   "id": "ESC_Frisch_print_linear--rho--theta--acute--rho0.5--pinned",
+   "label": "Acute ageing",
+   "series": "ρ = 0.5, θ pinned",
+   "panel": "Pension design θ",
+   "value": 0.544496,
+   "text": "0.544",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "theta",
+     "rho": 0.5,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--theta--acute--rho0.5--chosen",
+   "label": "Acute ageing",
+   "series": "ρ = 0.5, θ chosen",
+   "panel": "Pension design θ",
+   "value": 0.7009141197,
+   "text": "0.701",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "theta",
+     "rho": 0.5,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--theta--income--rho0.5--pinned",
+   "label": "French income distr.",
+   "series": "ρ = 0.5, θ pinned",
+   "panel": "Pension design θ",
+   "value": 0.544496,
+   "text": "0.544",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "theta",
+     "rho": 0.5,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--theta--income--rho0.5--chosen",
+   "label": "French income distr.",
+   "series": "ρ = 0.5, θ chosen",
+   "panel": "Pension design θ",
+   "value": 0.4870923079,
+   "text": "0.487",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "theta",
+     "rho": 0.5,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--theta--voting--rho0.5--pinned",
+   "label": "French voting",
+   "series": "ρ = 0.5, θ pinned",
+   "panel": "Pension design θ",
+   "value": 0.544496,
+   "text": "0.544",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "theta",
+     "rho": 0.5,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--theta--voting--rho0.5--chosen",
+   "label": "French voting",
+   "series": "ρ = 0.5, θ chosen",
+   "panel": "Pension design θ",
+   "value": 0.5170038161,
+   "text": "0.517",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "theta",
+     "rho": 0.5,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--theta--leisure--rho0.5--pinned",
+   "label": "French leisure",
+   "series": "ρ = 0.5, θ pinned",
+   "panel": "Pension design θ",
+   "value": 0.544496,
+   "text": "0.544",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "theta",
+     "rho": 0.5,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--theta--leisure--rho0.5--chosen",
+   "label": "French leisure",
+   "series": "ρ = 0.5, θ chosen",
+   "panel": "Pension design θ",
+   "value": 0.5444925126,
+   "text": "0.544",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "theta",
+     "rho": 0.5,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--theta--acute--rho1.0--pinned",
+   "label": "Acute ageing",
+   "series": "ρ = 1, the paper's, θ pinned",
+   "panel": "Pension design θ",
+   "value": 0.544496,
+   "text": "0.544",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "theta",
+     "rho": 1.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--theta--acute--rho1.0--chosen",
+   "label": "Acute ageing",
+   "series": "ρ = 1, the paper's, θ chosen",
+   "panel": "Pension design θ",
+   "value": 0.7163525619,
+   "text": "0.716",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "theta",
+     "rho": 1.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--theta--income--rho1.0--pinned",
+   "label": "French income distr.",
+   "series": "ρ = 1, the paper's, θ pinned",
+   "panel": "Pension design θ",
+   "value": 0.544496,
+   "text": "0.544",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "theta",
+     "rho": 1.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--theta--income--rho1.0--chosen",
+   "label": "French income distr.",
+   "series": "ρ = 1, the paper's, θ chosen",
+   "panel": "Pension design θ",
+   "value": 0.5587176993,
+   "text": "0.559",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "theta",
+     "rho": 1.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--theta--voting--rho1.0--pinned",
+   "label": "French voting",
+   "series": "ρ = 1, the paper's, θ pinned",
+   "panel": "Pension design θ",
+   "value": 0.544496,
+   "text": "0.544",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "theta",
+     "rho": 1.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--theta--voting--rho1.0--chosen",
+   "label": "French voting",
+   "series": "ρ = 1, the paper's, θ chosen",
+   "panel": "Pension design θ",
+   "value": 0.4436348693,
+   "text": "0.444",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "theta",
+     "rho": 1.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--theta--leisure--rho1.0--pinned",
+   "label": "French leisure",
+   "series": "ρ = 1, the paper's, θ pinned",
+   "panel": "Pension design θ",
+   "value": 0.544496,
+   "text": "0.544",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "theta",
+     "rho": 1.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--theta--leisure--rho1.0--chosen",
+   "label": "French leisure",
+   "series": "ρ = 1, the paper's, θ chosen",
+   "panel": "Pension design θ",
+   "value": 0.544496,
+   "text": "0.544",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "theta",
+     "rho": 1.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--theta--acute--rho2.0--pinned",
+   "label": "Acute ageing",
+   "series": "ρ = 2, θ pinned",
+   "panel": "Pension design θ",
+   "value": 0.544496,
+   "text": "0.544",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "theta",
+     "rho": 2.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--theta--acute--rho2.0--chosen",
+   "label": "Acute ageing",
+   "series": "ρ = 2, θ chosen",
+   "panel": "Pension design θ",
+   "value": 0.7344222693,
+   "text": "0.734",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "theta",
+     "rho": 2.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--theta--income--rho2.0--pinned",
+   "label": "French income distr.",
+   "series": "ρ = 2, θ pinned",
+   "panel": "Pension design θ",
+   "value": 0.544496,
+   "text": "0.544",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "theta",
+     "rho": 2.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--theta--income--rho2.0--chosen",
+   "label": "French income distr.",
+   "series": "ρ = 2, θ chosen",
+   "panel": "Pension design θ",
+   "value": 0.8463560777,
+   "text": "0.846",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "theta",
+     "rho": 2.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--theta--voting--rho2.0--pinned",
+   "label": "French voting",
+   "series": "ρ = 2, θ pinned",
+   "panel": "Pension design θ",
+   "value": 0.544496,
+   "text": "0.544",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "theta",
+     "rho": 2.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--theta--voting--rho2.0--chosen",
+   "label": "French voting",
+   "series": "ρ = 2, θ chosen",
+   "panel": "Pension design θ",
+   "value": 0.08416869915,
+   "text": "0.084",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "theta",
+     "rho": 2.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--theta--leisure--rho2.0--pinned",
+   "label": "French leisure",
+   "series": "ρ = 2, θ pinned",
+   "panel": "Pension design θ",
+   "value": 0.544496,
+   "text": "0.544",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "theta",
+     "rho": 2.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--theta--leisure--rho2.0--chosen",
+   "label": "French leisure",
+   "series": "ρ = 2, θ chosen",
+   "panel": "Pension design θ",
+   "value": 0.5445052389,
+   "text": "0.545",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "theta",
+     "rho": 2.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--tau--acute--rho0.5--pinned",
+   "label": "Acute ageing",
+   "series": "ρ = 0.5, θ pinned",
+   "panel": "Tax rate",
+   "value": 7.774351951,
+   "text": "+7.77 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "tau",
+     "rho": 0.5,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--tau--acute--rho0.5--chosen",
+   "label": "Acute ageing",
+   "series": "ρ = 0.5, θ chosen",
+   "panel": "Tax rate",
+   "value": 8.565989772,
+   "text": "+8.57 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "tau",
+     "rho": 0.5,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--tau--income--rho0.5--pinned",
+   "label": "French income distr.",
+   "series": "ρ = 0.5, θ pinned",
+   "panel": "Tax rate",
+   "value": -1.009888618,
+   "text": "−1.01 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "tau",
+     "rho": 0.5,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--tau--income--rho0.5--chosen",
+   "label": "French income distr.",
+   "series": "ρ = 0.5, θ chosen",
+   "panel": "Tax rate",
+   "value": -1.054073396,
+   "text": "−1.05 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "tau",
+     "rho": 0.5,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--tau--voting--rho0.5--pinned",
+   "label": "French voting",
+   "series": "ρ = 0.5, θ pinned",
+   "panel": "Tax rate",
+   "value": 0.4386037915,
+   "text": "+0.44 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "tau",
+     "rho": 0.5,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--tau--voting--rho0.5--chosen",
+   "label": "French voting",
+   "series": "ρ = 0.5, θ chosen",
+   "panel": "Tax rate",
+   "value": 0.3937876464,
+   "text": "+0.39 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "tau",
+     "rho": 0.5,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--tau--leisure--rho0.5--pinned",
+   "label": "French leisure",
+   "series": "ρ = 0.5, θ pinned",
+   "panel": "Tax rate",
+   "value": 0.001447818548,
+   "text": "+0.001 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "tau",
+     "rho": 0.5,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--tau--leisure--rho0.5--chosen",
+   "label": "French leisure",
+   "series": "ρ = 0.5, θ chosen",
+   "panel": "Tax rate",
+   "value": 0.0006566970965,
+   "text": "+0.001 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "tau",
+     "rho": 0.5,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--tau--acute--rho1.0--pinned",
+   "label": "Acute ageing",
+   "series": "ρ = 1, the paper's, θ pinned",
+   "panel": "Tax rate",
+   "value": 7.406919792,
+   "text": "+7.41 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "tau",
+     "rho": 1.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--tau--acute--rho1.0--chosen",
+   "label": "Acute ageing",
+   "series": "ρ = 1, the paper's, θ chosen",
+   "panel": "Tax rate",
+   "value": 8.000918226,
+   "text": "+8.00 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "tau",
+     "rho": 1.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--tau--income--rho1.0--pinned",
+   "label": "French income distr.",
+   "series": "ρ = 1, the paper's, θ pinned",
+   "panel": "Tax rate",
+   "value": -1.065648067,
+   "text": "−1.07 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "tau",
+     "rho": 1.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--tau--income--rho1.0--chosen",
+   "label": "French income distr.",
+   "series": "ρ = 1, the paper's, θ chosen",
+   "panel": "Tax rate",
+   "value": -1.061598185,
+   "text": "−1.06 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "tau",
+     "rho": 1.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--tau--voting--rho1.0--pinned",
+   "label": "French voting",
+   "series": "ρ = 1, the paper's, θ pinned",
+   "panel": "Tax rate",
+   "value": 1.282048815,
+   "text": "+1.28 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "tau",
+     "rho": 1.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--tau--voting--rho1.0--chosen",
+   "label": "French voting",
+   "series": "ρ = 1, the paper's, θ chosen",
+   "panel": "Tax rate",
+   "value": 1.264635222,
+   "text": "+1.26 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "tau",
+     "rho": 1.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--tau--leisure--rho1.0--pinned",
+   "label": "French leisure",
+   "series": "ρ = 1, the paper's, θ pinned",
+   "panel": "Tax rate",
+   "value": 0.0,
+   "text": "0.0000 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "tau",
+     "rho": 1.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--tau--leisure--rho1.0--chosen",
+   "label": "French leisure",
+   "series": "ρ = 1, the paper's, θ chosen",
+   "panel": "Tax rate",
+   "value": -3.588240816e-13,
+   "text": "0.0000 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "tau",
+     "rho": 1.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--tau--acute--rho2.0--pinned",
+   "label": "Acute ageing",
+   "series": "ρ = 2, θ pinned",
+   "panel": "Tax rate",
+   "value": 7.139724427,
+   "text": "+7.14 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "tau",
+     "rho": 2.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--tau--acute--rho2.0--chosen",
+   "label": "Acute ageing",
+   "series": "ρ = 2, θ chosen",
+   "panel": "Tax rate",
+   "value": 7.426063537,
+   "text": "+7.43 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "tau",
+     "rho": 2.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--tau--income--rho2.0--pinned",
+   "label": "French income distr.",
+   "series": "ρ = 2, θ pinned",
+   "panel": "Tax rate",
+   "value": -0.9378966136,
+   "text": "−0.94 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "tau",
+     "rho": 2.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--tau--income--rho2.0--chosen",
+   "label": "French income distr.",
+   "series": "ρ = 2, θ chosen",
+   "panel": "Tax rate",
+   "value": -0.6488413345,
+   "text": "−0.65 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "tau",
+     "rho": 2.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--tau--voting--rho2.0--pinned",
+   "label": "French voting",
+   "series": "ρ = 2, θ pinned",
+   "panel": "Tax rate",
+   "value": 2.661262486,
+   "text": "+2.66 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "tau",
+     "rho": 2.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--tau--voting--rho2.0--chosen",
+   "label": "French voting",
+   "series": "ρ = 2, θ chosen",
+   "panel": "Tax rate",
+   "value": 3.208983138,
+   "text": "+3.21 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "tau",
+     "rho": 2.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--tau--leisure--rho2.0--pinned",
+   "label": "French leisure",
+   "series": "ρ = 2, θ pinned",
+   "panel": "Tax rate",
+   "value": 0.0001717356671,
+   "text": "+0.0002 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "tau",
+     "rho": 2.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--tau--leisure--rho2.0--chosen",
+   "label": "French leisure",
+   "series": "ρ = 2, θ chosen",
+   "panel": "Tax rate",
+   "value": 0.0003305119503,
+   "text": "+0.0003 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "tau",
+     "rho": 2.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--sr--acute--rho0.5--pinned",
+   "label": "Acute ageing",
+   "series": "ρ = 0.5, θ pinned",
+   "panel": "Savings over GDP",
+   "value": -1.563723406,
+   "text": "−1.56 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "sr",
+     "rho": 0.5,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--sr--acute--rho0.5--chosen",
+   "label": "Acute ageing",
+   "series": "ρ = 0.5, θ chosen",
+   "panel": "Savings over GDP",
+   "value": -2.045953804,
+   "text": "−2.05 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "sr",
+     "rho": 0.5,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--sr--income--rho0.5--pinned",
+   "label": "French income distr.",
+   "series": "ρ = 0.5, θ pinned",
+   "panel": "Savings over GDP",
+   "value": 0.2813465615,
+   "text": "+0.28 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "sr",
+     "rho": 0.5,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--sr--income--rho0.5--chosen",
+   "label": "French income distr.",
+   "series": "ρ = 0.5, θ chosen",
+   "panel": "Savings over GDP",
+   "value": 0.4409000164,
+   "text": "+0.44 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "sr",
+     "rho": 0.5,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--sr--voting--rho0.5--pinned",
+   "label": "French voting",
+   "series": "ρ = 0.5, θ pinned",
+   "panel": "Savings over GDP",
+   "value": -0.2248148529,
+   "text": "−0.22 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "sr",
+     "rho": 0.5,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--sr--voting--rho0.5--chosen",
+   "label": "French voting",
+   "series": "ρ = 0.5, θ chosen",
+   "panel": "Savings over GDP",
+   "value": -0.1468269675,
+   "text": "−0.15 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "sr",
+     "rho": 0.5,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--sr--leisure--rho0.5--pinned",
+   "label": "French leisure",
+   "series": "ρ = 0.5, θ pinned",
+   "panel": "Savings over GDP",
+   "value": -0.0006279874909,
+   "text": "−0.001 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "sr",
+     "rho": 0.5,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--sr--leisure--rho0.5--chosen",
+   "label": "French leisure",
+   "series": "ρ = 0.5, θ chosen",
+   "panel": "Savings over GDP",
+   "value": -3.87984341e-05,
+   "text": "0.0000 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "sr",
+     "rho": 0.5,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--sr--acute--rho1.0--pinned",
+   "label": "Acute ageing",
+   "series": "ρ = 1, the paper's, θ pinned",
+   "panel": "Savings over GDP",
+   "value": -1.752803283,
+   "text": "−1.75 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "sr",
+     "rho": 1.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--sr--acute--rho1.0--chosen",
+   "label": "Acute ageing",
+   "series": "ρ = 1, the paper's, θ chosen",
+   "panel": "Savings over GDP",
+   "value": -1.954629208,
+   "text": "−1.95 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "sr",
+     "rho": 1.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--sr--income--rho1.0--pinned",
+   "label": "French income distr.",
+   "series": "ρ = 1, the paper's, θ pinned",
+   "panel": "Savings over GDP",
+   "value": 0.2582666972,
+   "text": "+0.26 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "sr",
+     "rho": 1.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--sr--income--rho1.0--chosen",
+   "label": "French income distr.",
+   "series": "ρ = 1, the paper's, θ chosen",
+   "panel": "Savings over GDP",
+   "value": 0.2849847002,
+   "text": "+0.28 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "sr",
+     "rho": 1.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--sr--voting--rho1.0--pinned",
+   "label": "French voting",
+   "series": "ρ = 1, the paper's, θ pinned",
+   "panel": "Savings over GDP",
+   "value": -0.4472214115,
+   "text": "−0.45 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "sr",
+     "rho": 1.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--sr--voting--rho1.0--chosen",
+   "label": "French voting",
+   "series": "ρ = 1, the paper's, θ chosen",
+   "panel": "Savings over GDP",
+   "value": -0.3160272701,
+   "text": "−0.32 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "sr",
+     "rho": 1.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--sr--leisure--rho1.0--pinned",
+   "label": "French leisure",
+   "series": "ρ = 1, the paper's, θ pinned",
+   "panel": "Savings over GDP",
+   "value": -8.881784197e-15,
+   "text": "0.0000 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "sr",
+     "rho": 1.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--sr--leisure--rho1.0--chosen",
+   "label": "French leisure",
+   "series": "ρ = 1, the paper's, θ chosen",
+   "panel": "Savings over GDP",
+   "value": 6.572520306e-13,
+   "text": "0.0000 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "sr",
+     "rho": 1.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--sr--acute--rho2.0--pinned",
+   "label": "Acute ageing",
+   "series": "ρ = 2, θ pinned",
+   "panel": "Savings over GDP",
+   "value": -1.737025008,
+   "text": "−1.74 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "sr",
+     "rho": 2.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--sr--acute--rho2.0--chosen",
+   "label": "Acute ageing",
+   "series": "ρ = 2, θ chosen",
+   "panel": "Savings over GDP",
+   "value": -1.791702558,
+   "text": "−1.79 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "sr",
+     "rho": 2.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--sr--income--rho2.0--pinned",
+   "label": "French income distr.",
+   "series": "ρ = 2, θ pinned",
+   "panel": "Savings over GDP",
+   "value": 0.1655908525,
+   "text": "+0.17 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "sr",
+     "rho": 2.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--sr--income--rho2.0--chosen",
+   "label": "French income distr.",
+   "series": "ρ = 2, θ chosen",
+   "panel": "Savings over GDP",
+   "value": 0.04319981872,
+   "text": "+0.04 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "sr",
+     "rho": 2.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--sr--voting--rho2.0--pinned",
+   "label": "French voting",
+   "series": "ρ = 2, θ pinned",
+   "panel": "Savings over GDP",
+   "value": -0.5472833265,
+   "text": "−0.55 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "sr",
+     "rho": 2.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--sr--voting--rho2.0--chosen",
+   "label": "French voting",
+   "series": "ρ = 2, θ chosen",
+   "panel": "Savings over GDP",
+   "value": -0.429577215,
+   "text": "−0.43 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "sr",
+     "rho": 2.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--sr--leisure--rho2.0--pinned",
+   "label": "French leisure",
+   "series": "ρ = 2, θ pinned",
+   "panel": "Savings over GDP",
+   "value": -8.229584919e-05,
+   "text": "−0.0001 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "sr",
+     "rho": 2.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--sr--leisure--rho2.0--chosen",
+   "label": "French leisure",
+   "series": "ρ = 2, θ chosen",
+   "panel": "Savings over GDP",
+   "value": 8.401199822e-05,
+   "text": "+0.0001 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "sr",
+     "rho": 2.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--workweek--acute--rho0.5--pinned",
+   "label": "Acute ageing",
+   "series": "ρ = 0.5, θ pinned",
+   "panel": "Workweek",
+   "value": -0.06182322286,
+   "text": "−0.06 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "workweek",
+     "rho": 0.5,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--workweek--acute--rho0.5--chosen",
+   "label": "Acute ageing",
+   "series": "ρ = 0.5, θ chosen",
+   "panel": "Workweek",
+   "value": -0.3093583927,
+   "text": "−0.31 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "workweek",
+     "rho": 0.5,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--workweek--income--rho0.5--pinned",
+   "label": "French income distr.",
+   "series": "ρ = 0.5, θ pinned",
+   "panel": "Workweek",
+   "value": 1.002376615,
+   "text": "+1.00 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "workweek",
+     "rho": 0.5,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--workweek--income--rho0.5--chosen",
+   "label": "French income distr.",
+   "series": "ρ = 0.5, θ chosen",
+   "panel": "Workweek",
+   "value": 0.9812140869,
+   "text": "+0.98 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "workweek",
+     "rho": 0.5,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--workweek--voting--rho0.5--pinned",
+   "label": "French voting",
+   "series": "ρ = 0.5, θ pinned",
+   "panel": "Workweek",
+   "value": -0.1208141656,
+   "text": "−0.12 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "workweek",
+     "rho": 0.5,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--workweek--voting--rho0.5--chosen",
+   "label": "French voting",
+   "series": "ρ = 0.5, θ chosen",
+   "panel": "Workweek",
+   "value": -0.1312365226,
+   "text": "−0.13 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "workweek",
+     "rho": 0.5,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--workweek--leisure--rho0.5--pinned",
+   "label": "French leisure",
+   "series": "ρ = 0.5, θ pinned",
+   "panel": "Workweek",
+   "value": -4.126688416,
+   "text": "−4.13 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "workweek",
+     "rho": 0.5,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--workweek--leisure--rho0.5--chosen",
+   "label": "French leisure",
+   "series": "ρ = 0.5, θ chosen",
+   "panel": "Workweek",
+   "value": -4.139039462,
+   "text": "−4.14 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "workweek",
+     "rho": 0.5,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--workweek--acute--rho1.0--pinned",
+   "label": "Acute ageing",
+   "series": "ρ = 1, the paper's, θ pinned",
+   "panel": "Workweek",
+   "value": -0.3505111531,
+   "text": "−0.35 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "workweek",
+     "rho": 1.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--workweek--acute--rho1.0--chosen",
+   "label": "Acute ageing",
+   "series": "ρ = 1, the paper's, θ chosen",
+   "panel": "Workweek",
+   "value": -0.4397062603,
+   "text": "−0.44 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "workweek",
+     "rho": 1.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--workweek--income--rho1.0--pinned",
+   "label": "French income distr.",
+   "series": "ρ = 1, the paper's, θ pinned",
+   "panel": "Workweek",
+   "value": 0.9509131745,
+   "text": "+0.95 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "workweek",
+     "rho": 1.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--workweek--income--rho1.0--chosen",
+   "label": "French income distr.",
+   "series": "ρ = 1, the paper's, θ chosen",
+   "panel": "Workweek",
+   "value": 0.9689168562,
+   "text": "+0.97 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "workweek",
+     "rho": 1.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--workweek--voting--rho1.0--pinned",
+   "label": "French voting",
+   "series": "ρ = 1, the paper's, θ pinned",
+   "panel": "Workweek",
+   "value": -0.2872786154,
+   "text": "−0.29 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "workweek",
+     "rho": 1.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--workweek--voting--rho1.0--chosen",
+   "label": "French voting",
+   "series": "ρ = 1, the paper's, θ chosen",
+   "panel": "Workweek",
+   "value": -0.372147212,
+   "text": "−0.37 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "workweek",
+     "rho": 1.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--workweek--leisure--rho1.0--pinned",
+   "label": "French leisure",
+   "series": "ρ = 1, the paper's, θ pinned",
+   "panel": "Workweek",
+   "value": -4.065130097,
+   "text": "−4.07 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "workweek",
+     "rho": 1.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--workweek--leisure--rho1.0--chosen",
+   "label": "French leisure",
+   "series": "ρ = 1, the paper's, θ chosen",
+   "panel": "Workweek",
+   "value": -4.077370914,
+   "text": "−4.08 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "workweek",
+     "rho": 1.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--workweek--acute--rho2.0--pinned",
+   "label": "Acute ageing",
+   "series": "ρ = 2, θ pinned",
+   "panel": "Workweek",
+   "value": -0.5622654065,
+   "text": "−0.56 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "workweek",
+     "rho": 2.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--workweek--acute--rho2.0--chosen",
+   "label": "Acute ageing",
+   "series": "ρ = 2, θ chosen",
+   "panel": "Workweek",
+   "value": -0.546599529,
+   "text": "−0.55 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "acute",
+     "outcome": "workweek",
+     "rho": 2.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--workweek--income--rho2.0--pinned",
+   "label": "French income distr.",
+   "series": "ρ = 2, θ pinned",
+   "panel": "Workweek",
+   "value": 0.8624874039,
+   "text": "+0.86 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "workweek",
+     "rho": 2.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--workweek--income--rho2.0--chosen",
+   "label": "French income distr.",
+   "series": "ρ = 2, θ chosen",
+   "panel": "Workweek",
+   "value": 1.009070977,
+   "text": "+1.01 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "income",
+     "outcome": "workweek",
+     "rho": 2.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--workweek--voting--rho2.0--pinned",
+   "label": "French voting",
+   "series": "ρ = 2, θ pinned",
+   "panel": "Workweek",
+   "value": -0.4625536995,
+   "text": "−0.46 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "workweek",
+     "rho": 2.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--workweek--voting--rho2.0--chosen",
+   "label": "French voting",
+   "series": "ρ = 2, θ chosen",
+   "panel": "Workweek",
+   "value": -0.9668567483,
+   "text": "−0.97 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "voting",
+     "outcome": "workweek",
+     "rho": 2.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--workweek--leisure--rho2.0--pinned",
+   "label": "French leisure",
+   "series": "ρ = 2, θ pinned",
+   "panel": "Workweek",
+   "value": -4.018559385,
+   "text": "−4.02 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "workweek",
+     "rho": 2.0,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--rho--workweek--leisure--rho2.0--chosen",
+   "label": "French leisure",
+   "series": "ρ = 2, θ chosen",
+   "panel": "Workweek",
+   "value": -4.028852258,
+   "text": "−4.03 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "main",
+     "scenario": "leisure",
+     "outcome": "workweek",
+     "rho": 2.0,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--xi--theta--acute--xi0.2--pinned",
+   "label": "Acute ageing",
+   "series": "ξ = 0.2, θ pinned",
+   "panel": "Pension design θ",
+   "value": 0.544496,
+   "text": "0.544",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "theta",
+     "xi": 0.2,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--xi--theta--acute--xi0.2--chosen",
+   "label": "Acute ageing",
+   "series": "ξ = 0.2, θ chosen",
+   "panel": "Pension design θ",
+   "value": 0.717457198,
+   "text": "0.717",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "theta",
+     "xi": 0.2,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--xi--theta--acute--xi0.3--pinned",
+   "label": "Acute ageing",
+   "series": "ξ = 0.3, the paper's, θ pinned",
+   "panel": "Pension design θ",
+   "value": 0.544496,
+   "text": "0.544",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "theta",
+     "xi": 0.3,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--xi--theta--acute--xi0.3--chosen",
+   "label": "Acute ageing",
+   "series": "ξ = 0.3, the paper's, θ chosen",
+   "panel": "Pension design θ",
+   "value": 0.7163525619,
+   "text": "0.716",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "theta",
+     "xi": 0.3,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--xi--theta--acute--xi0.4--pinned",
+   "label": "Acute ageing",
+   "series": "ξ = 0.4, θ pinned",
+   "panel": "Pension design θ",
+   "value": 0.544496,
+   "text": "0.544",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "theta",
+     "xi": 0.4,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--xi--theta--acute--xi0.4--chosen",
+   "label": "Acute ageing",
+   "series": "ξ = 0.4, θ chosen",
+   "panel": "Pension design θ",
+   "value": 0.7154809688,
+   "text": "0.715",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "level",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "theta",
+     "xi": 0.4,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--xi--tau--acute--xi0.2--pinned",
+   "label": "Acute ageing",
+   "series": "ξ = 0.2, θ pinned",
+   "panel": "Tax rate",
+   "value": 7.751259289,
+   "text": "+7.75 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "tau",
+     "xi": 0.2,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--xi--tau--acute--xi0.2--chosen",
+   "label": "Acute ageing",
+   "series": "ξ = 0.2, θ chosen",
+   "panel": "Tax rate",
+   "value": 8.373653262,
+   "text": "+8.37 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "tau",
+     "xi": 0.2,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--xi--tau--acute--xi0.3--pinned",
+   "label": "Acute ageing",
+   "series": "ξ = 0.3, the paper's, θ pinned",
+   "panel": "Tax rate",
+   "value": 7.406919792,
+   "text": "+7.41 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "tau",
+     "xi": 0.3,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--xi--tau--acute--xi0.3--chosen",
+   "label": "Acute ageing",
+   "series": "ξ = 0.3, the paper's, θ chosen",
+   "panel": "Tax rate",
+   "value": 8.000918226,
+   "text": "+8.00 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "tau",
+     "xi": 0.3,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--xi--tau--acute--xi0.4--pinned",
+   "label": "Acute ageing",
+   "series": "ξ = 0.4, θ pinned",
+   "panel": "Tax rate",
+   "value": 7.085134072,
+   "text": "+7.09 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "tau",
+     "xi": 0.4,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--xi--tau--acute--xi0.4--chosen",
+   "label": "Acute ageing",
+   "series": "ξ = 0.4, θ chosen",
+   "panel": "Tax rate",
+   "value": 7.652804077,
+   "text": "+7.65 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "tau",
+     "xi": 0.4,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--xi--sr--acute--xi0.2--pinned",
+   "label": "Acute ageing",
+   "series": "ξ = 0.2, θ pinned",
+   "panel": "Savings over GDP",
+   "value": -1.830651262,
+   "text": "−1.83 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "sr",
+     "xi": 0.2,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--xi--sr--acute--xi0.2--chosen",
+   "label": "Acute ageing",
+   "series": "ξ = 0.2, θ chosen",
+   "panel": "Savings over GDP",
+   "value": -2.029747781,
+   "text": "−2.03 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "sr",
+     "xi": 0.2,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--xi--sr--acute--xi0.3--pinned",
+   "label": "Acute ageing",
+   "series": "ξ = 0.3, the paper's, θ pinned",
+   "panel": "Savings over GDP",
+   "value": -1.752803283,
+   "text": "−1.75 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "sr",
+     "xi": 0.3,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--xi--sr--acute--xi0.3--chosen",
+   "label": "Acute ageing",
+   "series": "ξ = 0.3, the paper's, θ chosen",
+   "panel": "Savings over GDP",
+   "value": -1.954629208,
+   "text": "−1.95 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "sr",
+     "xi": 0.3,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--xi--sr--acute--xi0.4--pinned",
+   "label": "Acute ageing",
+   "series": "ξ = 0.4, θ pinned",
+   "panel": "Savings over GDP",
+   "value": -1.679260398,
+   "text": "−1.68 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "sr",
+     "xi": 0.4,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--xi--sr--acute--xi0.4--chosen",
+   "label": "Acute ageing",
+   "series": "ξ = 0.4, θ chosen",
+   "panel": "Savings over GDP",
+   "value": -1.884931857,
+   "text": "−1.88 p.p.",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "sr",
+     "xi": 0.4,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--xi--workweek--acute--xi0.2--pinned",
+   "label": "Acute ageing",
+   "series": "ξ = 0.2, θ pinned",
+   "panel": "Workweek",
+   "value": -0.3014408892,
+   "text": "−0.30 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "workweek",
+     "xi": 0.2,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--xi--workweek--acute--xi0.2--chosen",
+   "label": "Acute ageing",
+   "series": "ξ = 0.2, θ chosen",
+   "panel": "Workweek",
+   "value": -0.3652923092,
+   "text": "−0.37 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "workweek",
+     "xi": 0.2,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--xi--workweek--acute--xi0.3--pinned",
+   "label": "Acute ageing",
+   "series": "ξ = 0.3, the paper's, θ pinned",
+   "panel": "Workweek",
+   "value": -0.3505111531,
+   "text": "−0.35 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "workweek",
+     "xi": 0.3,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--xi--workweek--acute--xi0.3--chosen",
+   "label": "Acute ageing",
+   "series": "ξ = 0.3, the paper's, θ chosen",
+   "panel": "Workweek",
+   "value": -0.4397062603,
+   "text": "−0.44 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "workweek",
+     "xi": 0.3,
+     "reading": "chosen"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--xi--workweek--acute--xi0.4--pinned",
+   "label": "Acute ageing",
+   "series": "ξ = 0.4, θ pinned",
+   "panel": "Workweek",
+   "value": -0.3410431656,
+   "text": "−0.34 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "workweek",
+     "xi": 0.4,
+     "reading": "pinned"
+    }
+   }
+  },
+  {
+   "id": "ESC_Frisch_print_linear--xi--workweek--acute--xi0.4--chosen",
+   "label": "Acute ageing",
+   "series": "ξ = 0.4, θ chosen",
+   "panel": "Workweek",
+   "value": -0.4522545775,
+   "text": "−0.45 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Counterfactuals",
+    "column": "change",
+    "where": {
+     "host": "US",
+     "spec": "size",
+     "cost": "linear",
+     "source": "xi",
+     "scenario": "acute",
+     "outcome": "workweek",
+     "xi": 0.4,
+     "reading": "chosen"
+    }
+   }
+  }
+ ]
+}

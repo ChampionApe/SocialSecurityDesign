@@ -1,0 +1,1829 @@
+{
+ "figure": "ARG_ReformPaths_print",
+ "marks": [
+  {
+   "id": "ARG_ReformPaths_print--tau--rho0.5--pre--2010",
+   "label": "2010",
+   "series": "ρ = 0.5, pre-reform",
+   "panel": "Tax rate τ (%)",
+   "value": 11.81210576,
+   "text": "11.81%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 0.5,
+     "variable": "tau",
+     "year": 2010
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--tau--rho0.5--pre--2040",
+   "label": "2040",
+   "series": "ρ = 0.5, pre-reform",
+   "panel": "Tax rate τ (%)",
+   "value": 20.11127697,
+   "text": "20.11%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 0.5,
+     "variable": "tau",
+     "year": 2040
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--tau--rho0.5--pre--2070",
+   "label": "2070",
+   "series": "ρ = 0.5, pre-reform",
+   "panel": "Tax rate τ (%)",
+   "value": 24.99371817,
+   "text": "24.99%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 0.5,
+     "variable": "tau",
+     "year": 2070
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--tau--rho0.5--pre--2100",
+   "label": "2100",
+   "series": "ρ = 0.5, pre-reform",
+   "panel": "Tax rate τ (%)",
+   "value": 23.81936835,
+   "text": "23.82%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 0.5,
+     "variable": "tau",
+     "year": 2100
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--tau--rho0.5--reform--2010",
+   "label": "2010",
+   "series": "ρ = 0.5, reform",
+   "panel": "Tax rate τ (%)",
+   "value": 11.39225349,
+   "text": "11.39%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 0.5,
+     "variable": "tau",
+     "year": 2010
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--tau--rho0.5--reform--2040",
+   "label": "2040",
+   "series": "ρ = 0.5, reform",
+   "panel": "Tax rate τ (%)",
+   "value": 21.86443429,
+   "text": "21.86%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 0.5,
+     "variable": "tau",
+     "year": 2040
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--tau--rho0.5--reform--2070",
+   "label": "2070",
+   "series": "ρ = 0.5, reform",
+   "panel": "Tax rate τ (%)",
+   "value": 25.81079068,
+   "text": "25.81%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 0.5,
+     "variable": "tau",
+     "year": 2070
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--tau--rho0.5--reform--2100",
+   "label": "2100",
+   "series": "ρ = 0.5, reform",
+   "panel": "Tax rate τ (%)",
+   "value": 24.48049259,
+   "text": "24.48%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 0.5,
+     "variable": "tau",
+     "year": 2100
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--tau--rho1.0--pre--2010",
+   "label": "2010",
+   "series": "ρ = 1, the paper's, pre-reform",
+   "panel": "Tax rate τ (%)",
+   "value": 11.81210577,
+   "text": "11.81%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 1.0,
+     "variable": "tau",
+     "year": 2010
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--tau--rho1.0--pre--2040",
+   "label": "2040",
+   "series": "ρ = 1, the paper's, pre-reform",
+   "panel": "Tax rate τ (%)",
+   "value": 19.75469179,
+   "text": "19.75%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 1.0,
+     "variable": "tau",
+     "year": 2040
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--tau--rho1.0--pre--2070",
+   "label": "2070",
+   "series": "ρ = 1, the paper's, pre-reform",
+   "panel": "Tax rate τ (%)",
+   "value": 24.84726573,
+   "text": "24.85%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 1.0,
+     "variable": "tau",
+     "year": 2070
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--tau--rho1.0--pre--2100",
+   "label": "2100",
+   "series": "ρ = 1, the paper's, pre-reform",
+   "panel": "Tax rate τ (%)",
+   "value": 24.19257132,
+   "text": "24.19%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 1.0,
+     "variable": "tau",
+     "year": 2100
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--tau--rho1.0--reform--2010",
+   "label": "2010",
+   "series": "ρ = 1, the paper's, reform",
+   "panel": "Tax rate τ (%)",
+   "value": 13.76212328,
+   "text": "13.76%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 1.0,
+     "variable": "tau",
+     "year": 2010
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--tau--rho1.0--reform--2040",
+   "label": "2040",
+   "series": "ρ = 1, the paper's, reform",
+   "panel": "Tax rate τ (%)",
+   "value": 23.22405351,
+   "text": "23.22%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 1.0,
+     "variable": "tau",
+     "year": 2040
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--tau--rho1.0--reform--2070",
+   "label": "2070",
+   "series": "ρ = 1, the paper's, reform",
+   "panel": "Tax rate τ (%)",
+   "value": 27.55050091,
+   "text": "27.55%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 1.0,
+     "variable": "tau",
+     "year": 2070
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--tau--rho1.0--reform--2100",
+   "label": "2100",
+   "series": "ρ = 1, the paper's, reform",
+   "panel": "Tax rate τ (%)",
+   "value": 26.63455435,
+   "text": "26.63%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 1.0,
+     "variable": "tau",
+     "year": 2100
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--tau--rho2.0--pre--2010",
+   "label": "2010",
+   "series": "ρ = 2, pre-reform",
+   "panel": "Tax rate τ (%)",
+   "value": 11.81210576,
+   "text": "11.81%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 2.0,
+     "variable": "tau",
+     "year": 2010
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--tau--rho2.0--pre--2040",
+   "label": "2040",
+   "series": "ρ = 2, pre-reform",
+   "panel": "Tax rate τ (%)",
+   "value": 18.7959781,
+   "text": "18.80%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 2.0,
+     "variable": "tau",
+     "year": 2040
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--tau--rho2.0--pre--2070",
+   "label": "2070",
+   "series": "ρ = 2, pre-reform",
+   "panel": "Tax rate τ (%)",
+   "value": 23.29495725,
+   "text": "23.29%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 2.0,
+     "variable": "tau",
+     "year": 2070
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--tau--rho2.0--pre--2100",
+   "label": "2100",
+   "series": "ρ = 2, pre-reform",
+   "panel": "Tax rate τ (%)",
+   "value": 22.89657222,
+   "text": "22.90%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 2.0,
+     "variable": "tau",
+     "year": 2100
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--tau--rho2.0--reform--2010",
+   "label": "2010",
+   "series": "ρ = 2, reform",
+   "panel": "Tax rate τ (%)",
+   "value": 13.84487305,
+   "text": "13.84%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 2.0,
+     "variable": "tau",
+     "year": 2010
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--tau--rho2.0--reform--2040",
+   "label": "2040",
+   "series": "ρ = 2, reform",
+   "panel": "Tax rate τ (%)",
+   "value": 22.08554229,
+   "text": "22.09%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 2.0,
+     "variable": "tau",
+     "year": 2040
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--tau--rho2.0--reform--2070",
+   "label": "2070",
+   "series": "ρ = 2, reform",
+   "panel": "Tax rate τ (%)",
+   "value": 26.04423989,
+   "text": "26.04%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 2.0,
+     "variable": "tau",
+     "year": 2070
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--tau--rho2.0--reform--2100",
+   "label": "2100",
+   "series": "ρ = 2, reform",
+   "panel": "Tax rate τ (%)",
+   "value": 25.39354966,
+   "text": "25.39%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 2.0,
+     "variable": "tau",
+     "year": 2100
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--sr--rho0.5--pre--2010",
+   "label": "2010",
+   "series": "ρ = 0.5, pre-reform",
+   "panel": "Savings over GDP (%)",
+   "value": 13.8316207,
+   "text": "13.83%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 0.5,
+     "variable": "sr",
+     "year": 2010
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--sr--rho0.5--pre--2040",
+   "label": "2040",
+   "series": "ρ = 0.5, pre-reform",
+   "panel": "Savings over GDP (%)",
+   "value": 12.33150888,
+   "text": "12.33%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 0.5,
+     "variable": "sr",
+     "year": 2040
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--sr--rho0.5--pre--2070",
+   "label": "2070",
+   "series": "ρ = 0.5, pre-reform",
+   "panel": "Savings over GDP (%)",
+   "value": 11.64140257,
+   "text": "11.64%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 0.5,
+     "variable": "sr",
+     "year": 2070
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--sr--rho0.5--pre--2100",
+   "label": "2100",
+   "series": "ρ = 0.5, pre-reform",
+   "panel": "Savings over GDP (%)",
+   "value": 11.82567814,
+   "text": "11.83%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 0.5,
+     "variable": "sr",
+     "year": 2100
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--sr--rho0.5--reform--2010",
+   "label": "2010",
+   "series": "ρ = 0.5, reform",
+   "panel": "Savings over GDP (%)",
+   "value": 14.04246732,
+   "text": "14.04%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 0.5,
+     "variable": "sr",
+     "year": 2010
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--sr--rho0.5--reform--2040",
+   "label": "2040",
+   "series": "ρ = 0.5, reform",
+   "panel": "Savings over GDP (%)",
+   "value": 12.27315478,
+   "text": "12.27%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 0.5,
+     "variable": "sr",
+     "year": 2040
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--sr--rho0.5--reform--2070",
+   "label": "2070",
+   "series": "ρ = 0.5, reform",
+   "panel": "Savings over GDP (%)",
+   "value": 11.735987,
+   "text": "11.74%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 0.5,
+     "variable": "sr",
+     "year": 2070
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--sr--rho0.5--reform--2100",
+   "label": "2100",
+   "series": "ρ = 0.5, reform",
+   "panel": "Savings over GDP (%)",
+   "value": 11.94278352,
+   "text": "11.94%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 0.5,
+     "variable": "sr",
+     "year": 2100
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--sr--rho1.0--pre--2010",
+   "label": "2010",
+   "series": "ρ = 1, the paper's, pre-reform",
+   "panel": "Savings over GDP (%)",
+   "value": 13.32721028,
+   "text": "13.33%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 1.0,
+     "variable": "sr",
+     "year": 2010
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--sr--rho1.0--pre--2040",
+   "label": "2040",
+   "series": "ρ = 1, the paper's, pre-reform",
+   "panel": "Savings over GDP (%)",
+   "value": 11.56421082,
+   "text": "11.56%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 1.0,
+     "variable": "sr",
+     "year": 2040
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--sr--rho1.0--pre--2070",
+   "label": "2070",
+   "series": "ρ = 1, the paper's, pre-reform",
+   "panel": "Savings over GDP (%)",
+   "value": 10.88394896,
+   "text": "10.88%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 1.0,
+     "variable": "sr",
+     "year": 2070
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--sr--rho1.0--pre--2100",
+   "label": "2100",
+   "series": "ρ = 1, the paper's, pre-reform",
+   "panel": "Savings over GDP (%)",
+   "value": 10.97064032,
+   "text": "10.97%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 1.0,
+     "variable": "sr",
+     "year": 2100
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--sr--rho1.0--reform--2010",
+   "label": "2010",
+   "series": "ρ = 1, the paper's, reform",
+   "panel": "Savings over GDP (%)",
+   "value": 12.96299914,
+   "text": "12.96%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 1.0,
+     "variable": "sr",
+     "year": 2010
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--sr--rho1.0--reform--2040",
+   "label": "2040",
+   "series": "ρ = 1, the paper's, reform",
+   "panel": "Savings over GDP (%)",
+   "value": 11.13333524,
+   "text": "11.13%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 1.0,
+     "variable": "sr",
+     "year": 2040
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--sr--rho1.0--reform--2070",
+   "label": "2070",
+   "series": "ρ = 1, the paper's, reform",
+   "panel": "Savings over GDP (%)",
+   "value": 10.57328978,
+   "text": "10.57%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 1.0,
+     "variable": "sr",
+     "year": 2070
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--sr--rho1.0--reform--2100",
+   "label": "2100",
+   "series": "ρ = 1, the paper's, reform",
+   "panel": "Savings over GDP (%)",
+   "value": 10.69334497,
+   "text": "10.69%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 1.0,
+     "variable": "sr",
+     "year": 2100
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--sr--rho2.0--pre--2010",
+   "label": "2010",
+   "series": "ρ = 2, pre-reform",
+   "panel": "Savings over GDP (%)",
+   "value": 12.77657845,
+   "text": "12.78%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 2.0,
+     "variable": "sr",
+     "year": 2010
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--sr--rho2.0--pre--2040",
+   "label": "2040",
+   "series": "ρ = 2, pre-reform",
+   "panel": "Savings over GDP (%)",
+   "value": 10.93208413,
+   "text": "10.93%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 2.0,
+     "variable": "sr",
+     "year": 2040
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--sr--rho2.0--pre--2070",
+   "label": "2070",
+   "series": "ρ = 2, pre-reform",
+   "panel": "Savings over GDP (%)",
+   "value": 10.48019731,
+   "text": "10.48%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 2.0,
+     "variable": "sr",
+     "year": 2070
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--sr--rho2.0--pre--2100",
+   "label": "2100",
+   "series": "ρ = 2, pre-reform",
+   "panel": "Savings over GDP (%)",
+   "value": 10.54829539,
+   "text": "10.55%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 2.0,
+     "variable": "sr",
+     "year": 2100
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--sr--rho2.0--reform--2010",
+   "label": "2010",
+   "series": "ρ = 2, reform",
+   "panel": "Savings over GDP (%)",
+   "value": 12.49905151,
+   "text": "12.50%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 2.0,
+     "variable": "sr",
+     "year": 2010
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--sr--rho2.0--reform--2040",
+   "label": "2040",
+   "series": "ρ = 2, reform",
+   "panel": "Savings over GDP (%)",
+   "value": 10.6791078,
+   "text": "10.68%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 2.0,
+     "variable": "sr",
+     "year": 2040
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--sr--rho2.0--reform--2070",
+   "label": "2070",
+   "series": "ρ = 2, reform",
+   "panel": "Savings over GDP (%)",
+   "value": 10.30407482,
+   "text": "10.30%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 2.0,
+     "variable": "sr",
+     "year": 2070
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--sr--rho2.0--reform--2100",
+   "label": "2100",
+   "series": "ρ = 2, reform",
+   "panel": "Savings over GDP (%)",
+   "value": 10.38807727,
+   "text": "10.39%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 2.0,
+     "variable": "sr",
+     "year": 2100
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--workweek--rho0.5--pre--2010",
+   "label": "2010",
+   "series": "ρ = 0.5, pre-reform",
+   "panel": "Average workweek (hours)",
+   "value": 42.5375,
+   "text": "42.54 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 0.5,
+     "variable": "workweek",
+     "year": 2010
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--workweek--rho0.5--pre--2040",
+   "label": "2040",
+   "series": "ρ = 0.5, pre-reform",
+   "panel": "Average workweek (hours)",
+   "value": 42.3056864,
+   "text": "42.31 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 0.5,
+     "variable": "workweek",
+     "year": 2040
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--workweek--rho0.5--pre--2070",
+   "label": "2070",
+   "series": "ρ = 0.5, pre-reform",
+   "panel": "Average workweek (hours)",
+   "value": 42.06474839,
+   "text": "42.06 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 0.5,
+     "variable": "workweek",
+     "year": 2070
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--workweek--rho0.5--pre--2100",
+   "label": "2100",
+   "series": "ρ = 0.5, pre-reform",
+   "panel": "Average workweek (hours)",
+   "value": 42.19318917,
+   "text": "42.19 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 0.5,
+     "variable": "workweek",
+     "year": 2100
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--workweek--rho0.5--reform--2010",
+   "label": "2010",
+   "series": "ρ = 0.5, reform",
+   "panel": "Average workweek (hours)",
+   "value": 42.57498113,
+   "text": "42.57 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 0.5,
+     "variable": "workweek",
+     "year": 2010
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--workweek--rho0.5--reform--2040",
+   "label": "2040",
+   "series": "ρ = 0.5, reform",
+   "panel": "Average workweek (hours)",
+   "value": 42.0538818,
+   "text": "42.05 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 0.5,
+     "variable": "workweek",
+     "year": 2040
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--workweek--rho0.5--reform--2070",
+   "label": "2070",
+   "series": "ρ = 0.5, reform",
+   "panel": "Average workweek (hours)",
+   "value": 41.86818662,
+   "text": "41.87 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 0.5,
+     "variable": "workweek",
+     "year": 2070
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--workweek--rho0.5--reform--2100",
+   "label": "2100",
+   "series": "ρ = 0.5, reform",
+   "panel": "Average workweek (hours)",
+   "value": 42.05638831,
+   "text": "42.06 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 0.5,
+     "variable": "workweek",
+     "year": 2100
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--workweek--rho1.0--pre--2010",
+   "label": "2010",
+   "series": "ρ = 1, the paper's, pre-reform",
+   "panel": "Average workweek (hours)",
+   "value": 42.5375,
+   "text": "42.54 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 1.0,
+     "variable": "workweek",
+     "year": 2010
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--workweek--rho1.0--pre--2040",
+   "label": "2040",
+   "series": "ρ = 1, the paper's, pre-reform",
+   "panel": "Average workweek (hours)",
+   "value": 42.18416774,
+   "text": "42.18 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 1.0,
+     "variable": "workweek",
+     "year": 2040
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--workweek--rho1.0--pre--2070",
+   "label": "2070",
+   "series": "ρ = 1, the paper's, pre-reform",
+   "panel": "Average workweek (hours)",
+   "value": 41.76836672,
+   "text": "41.77 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 1.0,
+     "variable": "workweek",
+     "year": 2070
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--workweek--rho1.0--pre--2100",
+   "label": "2100",
+   "series": "ρ = 1, the paper's, pre-reform",
+   "panel": "Average workweek (hours)",
+   "value": 41.72868391,
+   "text": "41.73 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 1.0,
+     "variable": "workweek",
+     "year": 2100
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--workweek--rho1.0--reform--2010",
+   "label": "2010",
+   "series": "ρ = 1, the paper's, reform",
+   "panel": "Average workweek (hours)",
+   "value": 42.29694663,
+   "text": "42.30 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 1.0,
+     "variable": "workweek",
+     "year": 2010
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--workweek--rho1.0--reform--2040",
+   "label": "2040",
+   "series": "ρ = 1, the paper's, reform",
+   "panel": "Average workweek (hours)",
+   "value": 41.5366731,
+   "text": "41.54 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 1.0,
+     "variable": "workweek",
+     "year": 2040
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--workweek--rho1.0--reform--2070",
+   "label": "2070",
+   "series": "ρ = 1, the paper's, reform",
+   "panel": "Average workweek (hours)",
+   "value": 41.10112639,
+   "text": "41.10 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 1.0,
+     "variable": "workweek",
+     "year": 2070
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--workweek--rho1.0--reform--2100",
+   "label": "2100",
+   "series": "ρ = 1, the paper's, reform",
+   "panel": "Average workweek (hours)",
+   "value": 41.10340223,
+   "text": "41.10 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 1.0,
+     "variable": "workweek",
+     "year": 2100
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--workweek--rho2.0--pre--2010",
+   "label": "2010",
+   "series": "ρ = 2, pre-reform",
+   "panel": "Average workweek (hours)",
+   "value": 42.5375,
+   "text": "42.54 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 2.0,
+     "variable": "workweek",
+     "year": 2010
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--workweek--rho2.0--pre--2040",
+   "label": "2040",
+   "series": "ρ = 2, pre-reform",
+   "panel": "Average workweek (hours)",
+   "value": 42.1067755,
+   "text": "42.11 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 2.0,
+     "variable": "workweek",
+     "year": 2040
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--workweek--rho2.0--pre--2070",
+   "label": "2070",
+   "series": "ρ = 2, pre-reform",
+   "panel": "Average workweek (hours)",
+   "value": 41.68642256,
+   "text": "41.69 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 2.0,
+     "variable": "workweek",
+     "year": 2070
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--workweek--rho2.0--pre--2100",
+   "label": "2100",
+   "series": "ρ = 2, pre-reform",
+   "panel": "Average workweek (hours)",
+   "value": 41.6373874,
+   "text": "41.64 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 2.0,
+     "variable": "workweek",
+     "year": 2100
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--workweek--rho2.0--reform--2010",
+   "label": "2010",
+   "series": "ρ = 2, reform",
+   "panel": "Average workweek (hours)",
+   "value": 42.28334965,
+   "text": "42.28 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 2.0,
+     "variable": "workweek",
+     "year": 2010
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--workweek--rho2.0--reform--2040",
+   "label": "2040",
+   "series": "ρ = 2, reform",
+   "panel": "Average workweek (hours)",
+   "value": 41.52589297,
+   "text": "41.53 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 2.0,
+     "variable": "workweek",
+     "year": 2040
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--workweek--rho2.0--reform--2070",
+   "label": "2070",
+   "series": "ρ = 2, reform",
+   "panel": "Average workweek (hours)",
+   "value": 41.10096394,
+   "text": "41.10 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 2.0,
+     "variable": "workweek",
+     "year": 2070
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--workweek--rho2.0--reform--2100",
+   "label": "2100",
+   "series": "ρ = 2, reform",
+   "panel": "Average workweek (hours)",
+   "value": 41.09755509,
+   "text": "41.10 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 2.0,
+     "variable": "workweek",
+     "year": 2100
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--iota--rho0.5--pre--2010",
+   "label": "2010",
+   "series": "ρ = 0.5, pre-reform",
+   "panel": "Informal savings ratio ι",
+   "value": 0.31927522,
+   "text": "0.319",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 0.5,
+     "variable": "iota",
+     "year": 2010
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--iota--rho0.5--pre--2040",
+   "label": "2040",
+   "series": "ρ = 0.5, pre-reform",
+   "panel": "Informal savings ratio ι",
+   "value": 0.3697706804,
+   "text": "0.370",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 0.5,
+     "variable": "iota",
+     "year": 2040
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--iota--rho0.5--pre--2070",
+   "label": "2070",
+   "series": "ρ = 0.5, pre-reform",
+   "panel": "Informal savings ratio ι",
+   "value": 0.4013667846,
+   "text": "0.401",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 0.5,
+     "variable": "iota",
+     "year": 2070
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--iota--rho0.5--pre--2100",
+   "label": "2100",
+   "series": "ρ = 0.5, pre-reform",
+   "panel": "Informal savings ratio ι",
+   "value": 0.3933914321,
+   "text": "0.393",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 0.5,
+     "variable": "iota",
+     "year": 2100
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--iota--rho0.5--reform--2010",
+   "label": "2010",
+   "series": "ρ = 0.5, reform",
+   "panel": "Informal savings ratio ι",
+   "value": 0.2614912387,
+   "text": "0.261",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 0.5,
+     "variable": "iota",
+     "year": 2010
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--iota--rho0.5--reform--2040",
+   "label": "2040",
+   "series": "ρ = 0.5, reform",
+   "panel": "Informal savings ratio ι",
+   "value": 0.3145597795,
+   "text": "0.315",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 0.5,
+     "variable": "iota",
+     "year": 2040
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--iota--rho0.5--reform--2070",
+   "label": "2070",
+   "series": "ρ = 0.5, reform",
+   "panel": "Informal savings ratio ι",
+   "value": 0.3434535915,
+   "text": "0.343",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 0.5,
+     "variable": "iota",
+     "year": 2070
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--iota--rho0.5--reform--2100",
+   "label": "2100",
+   "series": "ρ = 0.5, reform",
+   "panel": "Informal savings ratio ι",
+   "value": 0.3334120576,
+   "text": "0.333",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 0.5,
+     "variable": "iota",
+     "year": 2100
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--iota--rho1.0--pre--2010",
+   "label": "2010",
+   "series": "ρ = 1, the paper's, pre-reform",
+   "panel": "Informal savings ratio ι",
+   "value": 0.3278822457,
+   "text": "0.328",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 1.0,
+     "variable": "iota",
+     "year": 2010
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--iota--rho1.0--pre--2040",
+   "label": "2040",
+   "series": "ρ = 1, the paper's, pre-reform",
+   "panel": "Informal savings ratio ι",
+   "value": 0.3791295398,
+   "text": "0.379",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 1.0,
+     "variable": "iota",
+     "year": 2040
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--iota--rho1.0--pre--2070",
+   "label": "2070",
+   "series": "ρ = 1, the paper's, pre-reform",
+   "panel": "Informal savings ratio ι",
+   "value": 0.4125738326,
+   "text": "0.413",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 1.0,
+     "variable": "iota",
+     "year": 2070
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--iota--rho1.0--pre--2100",
+   "label": "2100",
+   "series": "ρ = 1, the paper's, pre-reform",
+   "panel": "Informal savings ratio ι",
+   "value": 0.4080345476,
+   "text": "0.408",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 1.0,
+     "variable": "iota",
+     "year": 2100
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--iota--rho1.0--reform--2010",
+   "label": "2010",
+   "series": "ρ = 1, the paper's, reform",
+   "panel": "Informal savings ratio ι",
+   "value": 0.2692469227,
+   "text": "0.269",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 1.0,
+     "variable": "iota",
+     "year": 2010
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--iota--rho1.0--reform--2040",
+   "label": "2040",
+   "series": "ρ = 1, the paper's, reform",
+   "panel": "Informal savings ratio ι",
+   "value": 0.3188073888,
+   "text": "0.319",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 1.0,
+     "variable": "iota",
+     "year": 2040
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--iota--rho1.0--reform--2070",
+   "label": "2070",
+   "series": "ρ = 1, the paper's, reform",
+   "panel": "Informal savings ratio ι",
+   "value": 0.3518592817,
+   "text": "0.352",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 1.0,
+     "variable": "iota",
+     "year": 2070
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--iota--rho1.0--reform--2100",
+   "label": "2100",
+   "series": "ρ = 1, the paper's, reform",
+   "panel": "Informal savings ratio ι",
+   "value": 0.3445708441,
+   "text": "0.345",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 1.0,
+     "variable": "iota",
+     "year": 2100
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--iota--rho2.0--pre--2010",
+   "label": "2010",
+   "series": "ρ = 2, pre-reform",
+   "panel": "Informal savings ratio ι",
+   "value": 0.3306960154,
+   "text": "0.331",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 2.0,
+     "variable": "iota",
+     "year": 2010
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--iota--rho2.0--pre--2040",
+   "label": "2040",
+   "series": "ρ = 2, pre-reform",
+   "panel": "Informal savings ratio ι",
+   "value": 0.3764470473,
+   "text": "0.376",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 2.0,
+     "variable": "iota",
+     "year": 2040
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--iota--rho2.0--pre--2070",
+   "label": "2070",
+   "series": "ρ = 2, pre-reform",
+   "panel": "Informal savings ratio ι",
+   "value": 0.4048503366,
+   "text": "0.405",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 2.0,
+     "variable": "iota",
+     "year": 2070
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--iota--rho2.0--pre--2100",
+   "label": "2100",
+   "series": "ρ = 2, pre-reform",
+   "panel": "Informal savings ratio ι",
+   "value": 0.4021634583,
+   "text": "0.402",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "pre",
+    "where": {
+     "rho": 2.0,
+     "variable": "iota",
+     "year": 2100
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--iota--rho2.0--reform--2010",
+   "label": "2010",
+   "series": "ρ = 2, reform",
+   "panel": "Informal savings ratio ι",
+   "value": 0.2701047179,
+   "text": "0.270",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 2.0,
+     "variable": "iota",
+     "year": 2010
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--iota--rho2.0--reform--2040",
+   "label": "2040",
+   "series": "ρ = 2, reform",
+   "panel": "Informal savings ratio ι",
+   "value": 0.3108292692,
+   "text": "0.311",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 2.0,
+     "variable": "iota",
+     "year": 2040
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--iota--rho2.0--reform--2070",
+   "label": "2070",
+   "series": "ρ = 2, reform",
+   "panel": "Informal savings ratio ι",
+   "value": 0.3400102765,
+   "text": "0.340",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 2.0,
+     "variable": "iota",
+     "year": 2070
+    }
+   }
+  },
+  {
+   "id": "ARG_ReformPaths_print--iota--rho2.0--reform--2100",
+   "label": "2100",
+   "series": "ρ = 2, reform",
+   "panel": "Informal savings ratio ι",
+   "value": 0.3350222284,
+   "text": "0.335",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ARG_ReformPaths",
+    "column": "reform",
+    "where": {
+     "rho": 2.0,
+     "variable": "iota",
+     "year": 2100
+    }
+   }
+  }
+ ]
+}

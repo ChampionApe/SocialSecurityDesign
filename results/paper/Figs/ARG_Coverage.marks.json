@@ -1,0 +1,145 @@
+{
+ "figure": "ARG_Coverage",
+ "marks": [
+  {
+   "id": "ARG_Coverage--2001",
+   "label": "2001",
+   "series": "",
+   "panel": "Beneficiaries",
+   "value": 3.078885,
+   "text": "3.08 million",
+   "table": null,
+   "row": null
+  },
+  {
+   "id": "ARG_Coverage--2002",
+   "label": "2002",
+   "series": "",
+   "panel": "Beneficiaries",
+   "value": 3.031862,
+   "text": "3.03 million",
+   "table": null,
+   "row": null
+  },
+  {
+   "id": "ARG_Coverage--2003",
+   "label": "2003",
+   "series": "",
+   "panel": "Beneficiaries",
+   "value": 2.99597,
+   "text": "3.00 million",
+   "table": null,
+   "row": null
+  },
+  {
+   "id": "ARG_Coverage--2004",
+   "label": "2004",
+   "series": "",
+   "panel": "Beneficiaries",
+   "value": 2.960151,
+   "text": "2.96 million",
+   "table": null,
+   "row": null
+  },
+  {
+   "id": "ARG_Coverage--2005",
+   "label": "2005",
+   "series": "",
+   "panel": "Beneficiaries",
+   "value": 2.941757,
+   "text": "2.94 million",
+   "table": null,
+   "row": null
+  },
+  {
+   "id": "ARG_Coverage--2006",
+   "label": "2006",
+   "series": "",
+   "panel": "Beneficiaries",
+   "value": 3.076997,
+   "text": "3.08 million",
+   "table": null,
+   "row": null
+  },
+  {
+   "id": "ARG_Coverage--2007",
+   "label": "2007",
+   "series": "",
+   "panel": "Beneficiaries",
+   "value": 3.928621,
+   "text": "3.93 million",
+   "table": null,
+   "row": null
+  },
+  {
+   "id": "ARG_Coverage--2008",
+   "label": "2008",
+   "series": "",
+   "panel": "Beneficiaries",
+   "value": 4.314113,
+   "text": "4.31 million",
+   "table": null,
+   "row": null
+  },
+  {
+   "id": "ARG_Coverage--2009",
+   "label": "2009",
+   "series": "",
+   "panel": "Beneficiaries",
+   "value": 4.810732,
+   "text": "4.81 million",
+   "table": null,
+   "row": null
+  },
+  {
+   "id": "ARG_Coverage--2010",
+   "label": "2010",
+   "series": "",
+   "panel": "Beneficiaries",
+   "value": 4.942922,
+   "text": "4.94 million",
+   "table": null,
+   "row": null
+  },
+  {
+   "id": "ARG_Coverage--2011",
+   "label": "2011",
+   "series": "",
+   "panel": "Beneficiaries",
+   "value": 4.97294,
+   "text": "4.97 million",
+   "table": null,
+   "row": null
+  },
+  {
+   "id": "ARG_Coverage--2012",
+   "label": "2012",
+   "series": "",
+   "panel": "Beneficiaries",
+   "value": 4.971581,
+   "text": "4.97 million",
+   "table": null,
+   "row": null
+  },
+  {
+   "id": "ARG_Coverage--2013",
+   "label": "2013",
+   "series": "",
+   "panel": "Beneficiaries",
+   "value": 4.974032,
+   "text": "4.97 million",
+   "table": null,
+   "row": null
+  },
+  {
+   "id": "ARG_Coverage--2014",
+   "label": "2014",
+   "series": "",
+   "panel": "Beneficiaries",
+   "value": 4.975513,
+   "text": "4.98 million",
+   "table": null,
+   "row": null
+  }
+ ]
+}

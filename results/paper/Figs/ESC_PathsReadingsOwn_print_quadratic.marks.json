@@ -1,0 +1,2165 @@
+{
+ "figure": "ESC_PathsReadingsOwn_print_quadratic",
+ "marks": [
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--nu--UK--chosen--1990",
+   "label": "1990",
+   "series": "UK, design chosen",
+   "panel": "Workers per retiree ν",
+   "value": 1.091919431,
+   "text": "1.092",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "nu",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--nu--UK--chosen--2020",
+   "label": "2020",
+   "series": "UK, design chosen",
+   "panel": "Workers per retiree ν",
+   "value": 1.174034715,
+   "text": "1.174",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "nu",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--nu--UK--chosen--2050",
+   "label": "2050",
+   "series": "UK, design chosen",
+   "panel": "Workers per retiree ν",
+   "value": 1.121048169,
+   "text": "1.121",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "nu",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--nu--UK--chosen--2080",
+   "label": "2080",
+   "series": "UK, design chosen",
+   "panel": "Workers per retiree ν",
+   "value": 1.005980689,
+   "text": "1.006",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "nu",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--nu--UK--chosen--2110",
+   "label": "2110",
+   "series": "UK, design chosen",
+   "panel": "Workers per retiree ν",
+   "value": 1.005980689,
+   "text": "1.006",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "nu",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--theta--UK--chosen--1990",
+   "label": "1990",
+   "series": "UK, design chosen",
+   "panel": "Pension design θ",
+   "value": 0.3430687547,
+   "text": "0.343",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "theta",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--theta--UK--chosen--2020",
+   "label": "2020",
+   "series": "UK, design chosen",
+   "panel": "Pension design θ",
+   "value": 0.1812079997,
+   "text": "0.181",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "theta",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--theta--UK--chosen--2050",
+   "label": "2050",
+   "series": "UK, design chosen",
+   "panel": "Pension design θ",
+   "value": 0.279899498,
+   "text": "0.280",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "theta",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--theta--UK--chosen--2080",
+   "label": "2080",
+   "series": "UK, design chosen",
+   "panel": "Pension design θ",
+   "value": 0.4756638939,
+   "text": "0.476",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "theta",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--theta--UK--chosen--2110",
+   "label": "2110",
+   "series": "UK, design chosen",
+   "panel": "Pension design θ",
+   "value": 0.4874954947,
+   "text": "0.487",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "theta",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--theta--UK--pinned--1990",
+   "label": "1990",
+   "series": "UK, design pinned",
+   "panel": "Pension design θ",
+   "value": 0.181208,
+   "text": "0.181",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "theta",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--theta--UK--pinned--2020",
+   "label": "2020",
+   "series": "UK, design pinned",
+   "panel": "Pension design θ",
+   "value": 0.181208,
+   "text": "0.181",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "theta",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--theta--UK--pinned--2050",
+   "label": "2050",
+   "series": "UK, design pinned",
+   "panel": "Pension design θ",
+   "value": 0.181208,
+   "text": "0.181",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "theta",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--theta--UK--pinned--2080",
+   "label": "2080",
+   "series": "UK, design pinned",
+   "panel": "Pension design θ",
+   "value": 0.181208,
+   "text": "0.181",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "theta",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--theta--UK--pinned--2110",
+   "label": "2110",
+   "series": "UK, design pinned",
+   "panel": "Pension design θ",
+   "value": 0.181208,
+   "text": "0.181",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "theta",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--tau--UK--chosen--1990",
+   "label": "1990",
+   "series": "UK, design chosen",
+   "panel": "Tax rate τ, %",
+   "value": 13.16455883,
+   "text": "13.16%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "tau",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--tau--UK--chosen--2020",
+   "label": "2020",
+   "series": "UK, design chosen",
+   "panel": "Tax rate τ, %",
+   "value": 11.43164408,
+   "text": "11.43%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "tau",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--tau--UK--chosen--2050",
+   "label": "2050",
+   "series": "UK, design chosen",
+   "panel": "Tax rate τ, %",
+   "value": 12.51415447,
+   "text": "12.51%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "tau",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--tau--UK--chosen--2080",
+   "label": "2080",
+   "series": "UK, design chosen",
+   "panel": "Tax rate τ, %",
+   "value": 15.25129169,
+   "text": "15.25%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "tau",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--tau--UK--chosen--2110",
+   "label": "2110",
+   "series": "UK, design chosen",
+   "panel": "Tax rate τ, %",
+   "value": 15.26197812,
+   "text": "15.26%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "tau",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--tau--UK--pinned--1990",
+   "label": "1990",
+   "series": "UK, design pinned",
+   "panel": "Tax rate τ, %",
+   "value": 12.96255374,
+   "text": "12.96%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "tau",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--tau--UK--pinned--2020",
+   "label": "2020",
+   "series": "UK, design pinned",
+   "panel": "Tax rate τ, %",
+   "value": 11.43164408,
+   "text": "11.43%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "tau",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--tau--UK--pinned--2050",
+   "label": "2050",
+   "series": "UK, design pinned",
+   "panel": "Tax rate τ, %",
+   "value": 12.41220357,
+   "text": "12.41%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "tau",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--tau--UK--pinned--2080",
+   "label": "2080",
+   "series": "UK, design pinned",
+   "panel": "Tax rate τ, %",
+   "value": 14.63602067,
+   "text": "14.64%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "tau",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--tau--UK--pinned--2110",
+   "label": "2110",
+   "series": "UK, design pinned",
+   "panel": "Tax rate τ, %",
+   "value": 14.63602067,
+   "text": "14.64%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "tau",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--sr--UK--chosen--1990",
+   "label": "1990",
+   "series": "UK, design chosen",
+   "panel": "Savings over GDP, %",
+   "value": 15.86708086,
+   "text": "15.87%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "sr",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--sr--UK--chosen--2020",
+   "label": "2020",
+   "series": "UK, design chosen",
+   "panel": "Savings over GDP, %",
+   "value": 15.93384033,
+   "text": "15.93%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "sr",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--sr--UK--chosen--2050",
+   "label": "2050",
+   "series": "UK, design chosen",
+   "panel": "Savings over GDP, %",
+   "value": 15.14048574,
+   "text": "15.14%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "sr",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--sr--UK--chosen--2080",
+   "label": "2080",
+   "series": "UK, design chosen",
+   "panel": "Savings over GDP, %",
+   "value": 14.65857204,
+   "text": "14.66%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "sr",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--sr--UK--chosen--2110",
+   "label": "2110",
+   "series": "UK, design chosen",
+   "panel": "Savings over GDP, %",
+   "value": 14.65672366,
+   "text": "14.66%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "sr",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--sr--UK--pinned--1990",
+   "label": "1990",
+   "series": "UK, design pinned",
+   "panel": "Savings over GDP, %",
+   "value": 15.90399242,
+   "text": "15.90%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "sr",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--sr--UK--pinned--2020",
+   "label": "2020",
+   "series": "UK, design pinned",
+   "panel": "Savings over GDP, %",
+   "value": 16.00100258,
+   "text": "16.00%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "sr",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--sr--UK--pinned--2050",
+   "label": "2050",
+   "series": "UK, design pinned",
+   "panel": "Savings over GDP, %",
+   "value": 15.43660014,
+   "text": "15.44%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "sr",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--sr--UK--pinned--2080",
+   "label": "2080",
+   "series": "UK, design pinned",
+   "panel": "Savings over GDP, %",
+   "value": 15.04467139,
+   "text": "15.04%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "sr",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--sr--UK--pinned--2110",
+   "label": "2110",
+   "series": "UK, design pinned",
+   "panel": "Savings over GDP, %",
+   "value": 15.04467139,
+   "text": "15.04%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "sr",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--workweek--UK--chosen--1990",
+   "label": "1990",
+   "series": "UK, design chosen",
+   "panel": "Workweek, hours",
+   "value": 34.67316082,
+   "text": "34.67 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "workweek",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--workweek--UK--chosen--2020",
+   "label": "2020",
+   "series": "UK, design chosen",
+   "panel": "Workweek, hours",
+   "value": 34.78301892,
+   "text": "34.78 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "workweek",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--workweek--UK--chosen--2050",
+   "label": "2050",
+   "series": "UK, design chosen",
+   "panel": "Workweek, hours",
+   "value": 34.96118258,
+   "text": "34.96 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "workweek",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--workweek--UK--chosen--2080",
+   "label": "2080",
+   "series": "UK, design chosen",
+   "panel": "Workweek, hours",
+   "value": 34.87210762,
+   "text": "34.87 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "workweek",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--workweek--UK--chosen--2110",
+   "label": "2110",
+   "series": "UK, design chosen",
+   "panel": "Workweek, hours",
+   "value": 34.83454615,
+   "text": "34.83 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "workweek",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--workweek--UK--pinned--1990",
+   "label": "1990",
+   "series": "UK, design pinned",
+   "panel": "Workweek, hours",
+   "value": 34.71018607,
+   "text": "34.71 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "workweek",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--workweek--UK--pinned--2020",
+   "label": "2020",
+   "series": "UK, design pinned",
+   "panel": "Workweek, hours",
+   "value": 34.72680783,
+   "text": "34.73 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "workweek",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--workweek--UK--pinned--2050",
+   "label": "2050",
+   "series": "UK, design pinned",
+   "panel": "Workweek, hours",
+   "value": 34.7411251,
+   "text": "34.74 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "workweek",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--workweek--UK--pinned--2080",
+   "label": "2080",
+   "series": "UK, design pinned",
+   "panel": "Workweek, hours",
+   "value": 34.73473195,
+   "text": "34.73 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "workweek",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--UK--workweek--UK--pinned--2110",
+   "label": "2110",
+   "series": "UK, design pinned",
+   "panel": "Workweek, hours",
+   "value": 34.73244478,
+   "text": "34.73 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "UK",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "workweek",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--nu--FR--chosen--1990",
+   "label": "1990",
+   "series": "France, design chosen",
+   "panel": "Workers per retiree ν",
+   "value": 1.098687368,
+   "text": "1.099",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "nu",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--nu--FR--chosen--2020",
+   "label": "2020",
+   "series": "France, design chosen",
+   "panel": "Workers per retiree ν",
+   "value": 1.038558379,
+   "text": "1.039",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "nu",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--nu--FR--chosen--2050",
+   "label": "2050",
+   "series": "France, design chosen",
+   "panel": "Workers per retiree ν",
+   "value": 0.9672395885,
+   "text": "0.967",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "nu",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--nu--FR--chosen--2080",
+   "label": "2080",
+   "series": "France, design chosen",
+   "panel": "Workers per retiree ν",
+   "value": 0.9328993687,
+   "text": "0.933",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "nu",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--nu--FR--chosen--2110",
+   "label": "2110",
+   "series": "France, design chosen",
+   "panel": "Workers per retiree ν",
+   "value": 0.9328993687,
+   "text": "0.933",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "nu",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--theta--FR--chosen--1990",
+   "label": "1990",
+   "series": "France, design chosen",
+   "panel": "Pension design θ",
+   "value": 0.796293221,
+   "text": "0.796",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "theta",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--theta--FR--chosen--2020",
+   "label": "2020",
+   "series": "France, design chosen",
+   "panel": "Pension design θ",
+   "value": 0.82188,
+   "text": "0.822",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "theta",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--theta--FR--chosen--2050",
+   "label": "2050",
+   "series": "France, design chosen",
+   "panel": "Pension design θ",
+   "value": 0.8498994638,
+   "text": "0.850",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "theta",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--theta--FR--chosen--2080",
+   "label": "2080",
+   "series": "France, design chosen",
+   "panel": "Pension design θ",
+   "value": 0.8636290559,
+   "text": "0.864",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "theta",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--theta--FR--chosen--2110",
+   "label": "2110",
+   "series": "France, design chosen",
+   "panel": "Pension design θ",
+   "value": 0.8652683118,
+   "text": "0.865",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "theta",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--theta--FR--pinned--1990",
+   "label": "1990",
+   "series": "France, design pinned",
+   "panel": "Pension design θ",
+   "value": 0.82188,
+   "text": "0.822",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "theta",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--theta--FR--pinned--2020",
+   "label": "2020",
+   "series": "France, design pinned",
+   "panel": "Pension design θ",
+   "value": 0.82188,
+   "text": "0.822",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "theta",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--theta--FR--pinned--2050",
+   "label": "2050",
+   "series": "France, design pinned",
+   "panel": "Pension design θ",
+   "value": 0.82188,
+   "text": "0.822",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "theta",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--theta--FR--pinned--2080",
+   "label": "2080",
+   "series": "France, design pinned",
+   "panel": "Pension design θ",
+   "value": 0.82188,
+   "text": "0.822",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "theta",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--theta--FR--pinned--2110",
+   "label": "2110",
+   "series": "France, design pinned",
+   "panel": "Pension design θ",
+   "value": 0.82188,
+   "text": "0.822",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "theta",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--tau--FR--chosen--1990",
+   "label": "1990",
+   "series": "France, design chosen",
+   "panel": "Tax rate τ, %",
+   "value": 19.16302663,
+   "text": "19.16%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "tau",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--tau--FR--chosen--2020",
+   "label": "2020",
+   "series": "France, design chosen",
+   "panel": "Tax rate τ, %",
+   "value": 20.76618005,
+   "text": "20.77%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "tau",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--tau--FR--chosen--2050",
+   "label": "2050",
+   "series": "France, design chosen",
+   "panel": "Tax rate τ, %",
+   "value": 22.80899621,
+   "text": "22.81%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "tau",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--tau--FR--chosen--2080",
+   "label": "2080",
+   "series": "France, design chosen",
+   "panel": "Tax rate τ, %",
+   "value": 23.85167769,
+   "text": "23.85%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "tau",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--tau--FR--chosen--2110",
+   "label": "2110",
+   "series": "France, design chosen",
+   "panel": "Tax rate τ, %",
+   "value": 23.85382639,
+   "text": "23.85%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "tau",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--tau--FR--pinned--1990",
+   "label": "1990",
+   "series": "France, design pinned",
+   "panel": "Tax rate τ, %",
+   "value": 19.1825943,
+   "text": "19.18%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "tau",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--tau--FR--pinned--2020",
+   "label": "2020",
+   "series": "France, design pinned",
+   "panel": "Tax rate τ, %",
+   "value": 20.76618005,
+   "text": "20.77%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "tau",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--tau--FR--pinned--2050",
+   "label": "2050",
+   "series": "France, design pinned",
+   "panel": "Tax rate τ, %",
+   "value": 22.75026097,
+   "text": "22.75%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "tau",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--tau--FR--pinned--2080",
+   "label": "2080",
+   "series": "France, design pinned",
+   "panel": "Tax rate τ, %",
+   "value": 23.74965489,
+   "text": "23.75%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "tau",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--tau--FR--pinned--2110",
+   "label": "2110",
+   "series": "France, design pinned",
+   "panel": "Tax rate τ, %",
+   "value": 23.74965489,
+   "text": "23.75%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "tau",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--sr--FR--chosen--1990",
+   "label": "1990",
+   "series": "France, design chosen",
+   "panel": "Savings over GDP, %",
+   "value": 12.93569358,
+   "text": "12.94%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "sr",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--sr--FR--chosen--2020",
+   "label": "2020",
+   "series": "France, design chosen",
+   "panel": "Savings over GDP, %",
+   "value": 12.3633166,
+   "text": "12.36%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "sr",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--sr--FR--chosen--2050",
+   "label": "2050",
+   "series": "France, design chosen",
+   "panel": "Savings over GDP, %",
+   "value": 11.89234069,
+   "text": "11.89%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "sr",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--sr--FR--chosen--2080",
+   "label": "2080",
+   "series": "France, design chosen",
+   "panel": "Savings over GDP, %",
+   "value": 11.73030258,
+   "text": "11.73%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "sr",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--sr--FR--chosen--2110",
+   "label": "2110",
+   "series": "France, design chosen",
+   "panel": "Savings over GDP, %",
+   "value": 11.72997158,
+   "text": "11.73%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "sr",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--sr--FR--pinned--1990",
+   "label": "1990",
+   "series": "France, design pinned",
+   "panel": "Savings over GDP, %",
+   "value": 12.93256232,
+   "text": "12.93%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "sr",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--sr--FR--pinned--2020",
+   "label": "2020",
+   "series": "France, design pinned",
+   "panel": "Savings over GDP, %",
+   "value": 12.39172729,
+   "text": "12.39%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "sr",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--sr--FR--pinned--2050",
+   "label": "2050",
+   "series": "France, design pinned",
+   "panel": "Savings over GDP, %",
+   "value": 11.94546661,
+   "text": "11.95%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "sr",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--sr--FR--pinned--2080",
+   "label": "2080",
+   "series": "France, design pinned",
+   "panel": "Savings over GDP, %",
+   "value": 11.79092593,
+   "text": "11.79%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "sr",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--sr--FR--pinned--2110",
+   "label": "2110",
+   "series": "France, design pinned",
+   "panel": "Savings over GDP, %",
+   "value": 11.79092593,
+   "text": "11.79%",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "sr",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--workweek--FR--chosen--1990",
+   "label": "1990",
+   "series": "France, design chosen",
+   "panel": "Workweek, hours",
+   "value": 35.26989146,
+   "text": "35.27 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "workweek",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--workweek--FR--chosen--2020",
+   "label": "2020",
+   "series": "France, design chosen",
+   "panel": "Workweek, hours",
+   "value": 35.27351797,
+   "text": "35.27 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "workweek",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--workweek--FR--chosen--2050",
+   "label": "2050",
+   "series": "France, design chosen",
+   "panel": "Workweek, hours",
+   "value": 35.17292287,
+   "text": "35.17 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "workweek",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--workweek--FR--chosen--2080",
+   "label": "2080",
+   "series": "France, design chosen",
+   "panel": "Workweek, hours",
+   "value": 35.06224389,
+   "text": "35.06 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "workweek",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--workweek--FR--chosen--2110",
+   "label": "2110",
+   "series": "France, design chosen",
+   "panel": "Workweek, hours",
+   "value": 35.02156187,
+   "text": "35.02 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "chosen",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "workweek",
+     "year": 2110
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--workweek--FR--pinned--1990",
+   "label": "1990",
+   "series": "France, design pinned",
+   "panel": "Workweek, hours",
+   "value": 35.26476254,
+   "text": "35.26 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "workweek",
+     "year": 1990
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--workweek--FR--pinned--2020",
+   "label": "2020",
+   "series": "France, design pinned",
+   "panel": "Workweek, hours",
+   "value": 35.24023459,
+   "text": "35.24 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "workweek",
+     "year": 2020
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--workweek--FR--pinned--2050",
+   "label": "2050",
+   "series": "France, design pinned",
+   "panel": "Workweek, hours",
+   "value": 35.13610273,
+   "text": "35.14 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "workweek",
+     "year": 2050
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--workweek--FR--pinned--2080",
+   "label": "2080",
+   "series": "France, design pinned",
+   "panel": "Workweek, hours",
+   "value": 35.03712936,
+   "text": "35.04 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "workweek",
+     "year": 2080
+    }
+   }
+  },
+  {
+   "id": "ESC_PathsReadingsOwn_print_quadratic--FR--workweek--FR--pinned--2110",
+   "label": "2110",
+   "series": "France, design pinned",
+   "panel": "Workweek, hours",
+   "value": 35.00178463,
+   "text": "35.00 hours",
+   "table": null,
+   "row": null,
+   "data": {
+    "csv": "ESC_Paths",
+    "column": "pinned",
+    "where": {
+     "source": "host",
+     "country": "FR",
+     "spec": "size",
+     "rho": 1.0,
+     "wedgeFrom": "own",
+     "cost": "squared",
+     "variable": "workweek",
+     "year": 2110
+    }
+   }
+  }
+ ]
+}

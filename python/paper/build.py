@@ -45,6 +45,8 @@ OUTPUTS = {
     # --- Argentina (section 5). ---
     'ArgentinaCalibration':   ('table', tables.argentinaCalibration,  'Tables/ArgentinaCalibration.tex'),
     'ArgentinaUniversal':     ('table', tables.argentinaUniversal,    'Tables/ArgentinaUniversal.tex'),
+    # Figure 2 (fig:Arg), from data/argentinaCoverage.csv alone.
+    'ARG_Coverage':           ('figure', figures.argCoverage,         'Figs/ARG_Coverage.pdf'),
     'ARG_LOG_FourInOne':      ('figure', figures.argLogFourInOne,     'Figs/ARG_LOG_FourInOne.pdf'),
     'ARG_CRRA_LOG':           ('figure', figures.argCrraLog,          'Figs/ARG_CRRA_LOG.pdf'),
     # --- US / France / UK (section 6 and its appendix). The paper's calibration table is the U.S. and France
@@ -190,6 +192,20 @@ OUTPUTS = {
     'OECD_Counterfactuals':   ('data', siteData.oecdCounterfactuals,  'Data/OECD_Counterfactuals.csv'),
     'ESC_Counterfactuals':    ('data', siteData.escCounterfactuals,   'Data/ESC_Counterfactuals.csv'),
     'ESC_Paths':              ('data', siteData.escPaths,             'Data/ESC_Paths.csv'),
+    # The print twins of the interactive figures (figuresOA, after the datasets they read): one static figure per
+    # explorer, one per cost of section 7 where the explorer has a Cost control (`_print_linear`, `_print_quadratic`);
+    # page C1's readings at each country's own cost parameter in a figure of their own (`ESC_PathsReadingsOwn_print_*`).
+    'ARG_ReformPaths_print':  ('figure', figuresOA.argReformPathsPrint,  'Figs/ARG_ReformPaths_print.pdf'),
+    'OECD_Frisch_print':      ('figure', figuresOA.oecdFrischPrint,      'Figs/OECD_Frisch_print.pdf'),
+    'OECD_LeisureRows_print': ('figure', figuresOA.oecdLeisureRowsPrint, 'Figs/OECD_LeisureRows_print.pdf'),
+    **{'{}_print{}'.format(stem, figuresOA.PRINTCOST[k]): ('figure', partial(fn, k = k),
+                                                           'Figs/{}_print{}.pdf'.format(stem, figuresOA.PRINTCOST[k]))
+       for stem, fn in (('ESC_Costs', figuresOA.escCostsPrint), ('ESC_Frisch', figuresOA.escFrischPrint),
+                        ('ESC_PathsParameters', figuresOA.escPathsParametersPrint),
+                        ('ESC_PathsCountries', figuresOA.escPathsCountriesPrint),
+                        ('ESC_PathsReadings', figuresOA.escPathsReadingsPrint),
+                        ('ESC_PathsReadingsOwn', partial(figuresOA.escPathsReadingsPrint, wedgeFrom = 'own')))
+       for k in (1, 2)},
 }
 
 # Registered outputs that belong to the supplemental appendix alone: built into results/paper, never copied
@@ -207,6 +223,7 @@ ONLINE_ONLY = ({'OECD_Countries', 'OECD_Sources', 'OECD_Correlations', 'OECD_Ine
                 'ARG_SpendingBaseline'}
                | {n for n in OUTPUTS if n.startswith(('OECD26_Layer1_', 'OECD26_Omega_', 'OECD26_Slopes_'))}
                | {n for n in OUTPUTS if n.endswith(C.costSuffix(1))}
+               | {n for n in OUTPUTS if '_print' in n}
                | {n for n, e in OUTPUTS.items() if e[0] == 'data'})
 
 
